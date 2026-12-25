@@ -1,0 +1,16 @@
+{
+  "browser": { "mode": "launch", "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "headless": true },
+  "start_url": { "url": "http://127.0.0.1:4180/demo/dipanjan-reel.html" },
+  "environment": { "viewport": { "width": 1000, "height": 700, "device_scale_factor": 1 }, "locale": "en-US", "timezone": "UTC", "color_scheme": "dark", "reduced_motion": "no-preference", "service_workers": "block" },
+  "actions": [
+    { "step_id": "hero", "action": "wait_for_timeout", "duration_ms": 1500 },
+    { "step_id": "to_turnaround", "action": "click", "locator": { "kind": "role", "role": "button", "name": "next" } },
+    { "step_id": "turnaround", "action": "wait_for_timeout", "duration_ms": 2400 },
+    { "step_id": "to_expressions", "action": "click", "locator": { "kind": "role", "role": "button", "name": "next" } },
+    { "step_id": "expressions", "action": "wait_for_timeout", "duration_ms": 2900 },
+    { "step_id": "to_actions", "action": "click", "locator": { "kind": "role", "role": "button", "name": "next" } },
+    { "step_id": "actions", "action": "wait_for_timeout", "duration_ms": 3600 }
+  ],
+  "capture": { "after_each_step": ["screenshot"], "at_end": [], "events": ["console", "page-errors"] },
+  "command_timeout_ms": 90000
+}

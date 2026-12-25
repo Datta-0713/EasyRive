@@ -1,0 +1,35 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": { "url": "http://127.0.0.1:4180/" },
+  "environment": {
+    "viewport": { "width": 1440, "height": 900, "device_scale_factor": 1 },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    { "step_id": "settle", "action": "wait_for_timeout", "duration_ms": 2600 }
+  ],
+  "capture": {
+    "after_each_step": [],
+    "at_end": ["screenshot", "dom", "accessibility", "url"],
+    "events": ["network", "console", "page-errors", "websockets", "workers"],
+    "network": { "request_body": false, "response_body": true, "header_values": true },
+    "limits": {
+      "max_events": 5000,
+      "max_event_allocation_bytes": 16777216,
+      "max_total_event_allocation_bytes": 134217728,
+      "max_network_transactions": 512,
+      "max_network_body_bytes": 2097152,
+      "max_network_body_allocation_bytes": 16777216,
+      "max_network_header_allocation_bytes": 4194304,
+      "max_network_metadata_allocation_bytes": 4194304
+    }
+  }
+}

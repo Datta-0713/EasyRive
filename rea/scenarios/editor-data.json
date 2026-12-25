@@ -1,0 +1,189 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:4180/editor?fresh=1"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1600,
+      "height": 960,
+      "device_scale_factor": 1
+    },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "load",
+      "action": "wait_for_timeout",
+      "duration_ms": 1600
+    },
+    {
+      "step_id": "pick_shape",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Shape tool"
+      }
+    },
+    {
+      "step_id": "shape_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "place_rect",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".stage-canvas"
+      }
+    },
+    {
+      "step_id": "rect_placed",
+      "action": "wait_for_timeout",
+      "duration_ms": 450
+    },
+    {
+      "step_id": "open_data",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "tab",
+        "name": "Data panel"
+      }
+    },
+    {
+      "step_id": "data_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "add_vm",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Add view model"
+      }
+    },
+    {
+      "step_id": "vm_added",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "bind_opacity",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Bind Opacity"
+      }
+    },
+    {
+      "step_id": "opacity_bound",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "set_progress",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Value of ViewModel 1.progress']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "15"
+      }
+    },
+    {
+      "step_id": "progress_set",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "pick_prop_vis",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Layer property to bind']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "Visibility"
+      }
+    },
+    {
+      "step_id": "prop_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "bind_vis",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Bind Visibility"
+      }
+    },
+    {
+      "step_id": "vis_bound",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "hide_layer",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle ViewModel 1.visible"
+      }
+    },
+    {
+      "step_id": "hidden",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "show_layer",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle ViewModel 1.visible"
+      }
+    },
+    {
+      "step_id": "shown",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    }
+  ],
+  "capture": {
+    "after_each_step": [
+      "screenshot"
+    ],
+    "at_end": [
+      "screenshot",
+      "dom",
+      "accessibility",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:4180/editor?share=eyJuYW1lIjoiU2hhcmVkIGRlbW8iLCJhcnRib2FyZCI6eyJuYW1lIjoiQXJ0Ym9hcmQgMSIsIndpZHRoIjo2NDAsImhlaWdodCI6MzYwLCJmaWxsIjoiIzNiM2IzYiIsImRlc2lnbkJhY2tncm91bmQiOmZhbHNlLCJhbmltYXRlQmFja2dyb3VuZCI6ZmFsc2UsInNwbGFzaCI6ZmFsc2UsImxvYWRIaWRkZW4iOnRydWUsImludGVycG9sYXRpb24iOiJlYXNlSW5PdXQiLCJzaGFkZXJUYXJnZXRzIjp7Im1zbCI6dHJ1ZSwiZ2xzbCI6dHJ1ZSwid2dzbCI6dHJ1ZSwiaGxzbCI6dHJ1ZSwic3BpcnYiOnRydWV9LCJ0YWdzIjpbXX0sImxheWVycyI6W3siaWQiOiJzaGFwZS1hYmJrMzQxbmQiLCJ0eXBlIjoic2hhcGUiLCJzaGFwZUtpbmQiOiJzdGFyIiwibmFtZSI6IlNwYXJrIiwieCI6NDcwLCJ5IjoxMjAsInciOjEyMCwiaCI6MTIwLCJyb3RhdGlvbiI6MCwib3BhY2l0eSI6MSwiZmlsbCI6IiNmZmQxNjYiLCJzdHJva2UiOiJub25lIiwic3Ryb2tlV2lkdGgiOjAsInJhZGl1cyI6MCwidmlzaWJsZSI6dHJ1ZSwibG9ja2VkIjpmYWxzZX0seyJpZCI6InNoYXBlLTRtamd0ejFuZCIsInR5cGUiOiJzaGFwZSIsInNoYXBlS2luZCI6InJlY3QiLCJuYW1lIjoiUGFuZWwiLCJ4IjoxNjAsInkiOjE4MCwidyI6MTQwLCJoIjoxNDAsInJvdGF0aW9uIjowLCJvcGFjaXR5IjoxLCJmaWxsIjoiIzM1YTRmZiIsInN0cm9rZSI6Im5vbmUiLCJzdHJva2VXaWR0aCI6MCwicmFkaXVzIjoxMiwidmlzaWJsZSI6dHJ1ZSwibG9ja2VkIjpmYWxzZX1dLCJhbmltYXRpb25zIjpbeyJpZCI6ImFuaW0tdGltZWxpbmUtMSIsIm5hbWUiOiJUaW1lbGluZSAxIiwiZHVyYXRpb24iOjMwMDAsInRyYWNrcyI6eyJzaGFwZS00bWpndHoxbmQiOnsieCI6W3sidCI6MCwidmFsdWUiOjE2MCwiZWFzZSI6ImVhc2VJbk91dCIsIm1vZGUiOiJiZXppZXIifSx7InQiOjAuNSwidmFsdWUiOjQ4MCwiZWFzZSI6ImVhc2VJbk91dCIsIm1vZGUiOiJiZXppZXIifSx7InQiOjEsInZhbHVlIjoxNjAsImVhc2UiOiJlYXNlSW5PdXQiLCJtb2RlIjoiYmV6aWVyIn1dfSwic2hhcGUtYWJiazM0MW5kIjp7InJvdGF0aW9uIjpbeyJ0IjowLCJ2YWx1ZSI6MCwiZWFzZSI6ImxpbmVhciIsIm1vZGUiOiJsaW5lYXIifSx7InQiOjEsInZhbHVlIjozNjAsImVhc2UiOiJsaW5lYXIiLCJtb2RlIjoibGluZWFyIn1dfX19XSwic3RhdGVNYWNoaW5lIjp7Im5hbWUiOiJTdGF0ZSBNYWNoaW5lIDEiLCJpbnB1dHMiOlt7ImlkIjoiaW5wLWhvdmVyIiwibmFtZSI6ImlzSG92ZXJlZCIsInR5cGUiOiJib29sZWFuIiwidmFsdWUiOmZhbHNlfSx7ImlkIjoiaW5wLWZpcmUiLCJuYW1lIjoiZmlyZSIsInR5cGUiOiJ0cmlnZ2VyIiwidmFsdWUiOmZhbHNlfV0sInRyYW5zaXRpb25zIjpbeyJpZCI6InRyLTBvdm9ydjFuZCIsImZyb20iOiJlbnRyeSIsInRvIjoiYW5pbS10aW1lbGluZS0xIiwiY29uZGl0aW9uIjoiYWx3YXlzIiwiaW5wdXRJZCI6bnVsbH1dfSwidmlld01vZGVscyI6W10sImF1ZGlvIjpudWxsLCJhdWRpb0V2ZW50cyI6W119"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1600,
+      "height": 960,
+      "device_scale_factor": 1
+    },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "capture": {
+    "after_each_step": [
+      "screenshot"
+    ],
+    "at_end": [
+      "screenshot",
+      "dom",
+      "accessibility",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  },
+  "actions": [
+    {
+      "step_id": "load",
+      "action": "wait_for_timeout",
+      "duration_ms": 1800
+    },
+    {
+      "step_id": "opened",
+      "action": "wait_for_timeout",
+      "duration_ms": 500
+    }
+  ],
+  "command_timeout_ms": 90000
+}

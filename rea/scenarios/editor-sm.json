@@ -1,0 +1,209 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:4180/editor?fresh=1"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1600,
+      "height": 960,
+      "device_scale_factor": 1
+    },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "load",
+      "action": "wait_for_timeout",
+      "duration_ms": 1600
+    },
+    {
+      "step_id": "open_animations",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "tab",
+        "name": "Animations panel"
+      }
+    },
+    {
+      "step_id": "animations_panel_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "add_animation",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Add animation"
+      }
+    },
+    {
+      "step_id": "anim_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 450
+    },
+    {
+      "step_id": "to_design",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "tab",
+        "name": "Design"
+      }
+    },
+    {
+      "step_id": "design_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 450
+    },
+    {
+      "step_id": "add_trigger",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Trigger"
+      }
+    },
+    {
+      "step_id": "trigger_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "from_any",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Transition from']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "Any State"
+      }
+    },
+    {
+      "step_id": "to_timeline2",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Transition to']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "Timeline 2"
+      }
+    },
+    {
+      "step_id": "cond_trigger",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Transition condition']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "On trigger"
+      }
+    },
+    {
+      "step_id": "form_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 300
+    },
+    {
+      "step_id": "pick_input",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Transition input']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "trigger2"
+      }
+    },
+    {
+      "step_id": "add_transition",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Add transition"
+      }
+    },
+    {
+      "step_id": "transition_added",
+      "action": "wait_for_timeout",
+      "duration_ms": 450
+    },
+    {
+      "step_id": "play_sm",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Play state machine"
+      }
+    },
+    {
+      "step_id": "sm_running",
+      "action": "wait_for_timeout",
+      "duration_ms": 1300
+    },
+    {
+      "step_id": "fire_trigger",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Fire trigger2"
+      }
+    },
+    {
+      "step_id": "after_trigger",
+      "action": "wait_for_timeout",
+      "duration_ms": 500
+    },
+    {
+      "step_id": "toggle_bool",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle isHovered"
+      }
+    },
+    {
+      "step_id": "sm_done",
+      "action": "wait_for_timeout",
+      "duration_ms": 900
+    }
+  ],
+  "capture": {
+    "after_each_step": [
+      "screenshot"
+    ],
+    "at_end": [
+      "screenshot",
+      "dom",
+      "accessibility",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

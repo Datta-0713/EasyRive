@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "kind": "product_readiness",
+  "command": "product check",
+  "ok": true,
+  "checked_at": "2026-12-24T10:36:15.393Z",
+  "product": {
+    "name": "Ultimate REA",
+    "version": "0.1.0",
+    "package_name": "rea-agents",
+    "package_version": "7.1.0",
+    "node": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "offline": true,
+    "entry": "scripts/rea.mjs",
+    "entry_present": true
+  },
+  "checks": [
+    {
+      "id": "product_meta",
+      "ok": true,
+      "detail": "package rea-agents@7.1.0 against runtime 0.1.0"
+    },
+    {
+      "id": "unified_entry",
+      "ok": true,
+      "detail": "scripts/rea.mjs front door is present"
+    },
+    {
+      "id": "templates",
+      "ok": true,
+      "detail": "5 prompt templates, rules 1537 chars, skill 1742 chars"
+    },
+    {
+      "id": "tool_counts",
+      "ok": true,
+      "detail": "base default 17, extended 7, unified default 18, unified total 25"
+    },
+    {
+      "id": "doctor_required",
+      "ok": true,
+      "detail": "all required doctor checks are satisfied"
+    },
+    {
+      "id": "offline",
+      "ok": true,
+      "detail": "local-only workflows; no network access is required"
+    }
+  ],
+  "tools": {
+    "base_default": 17,
+    "extended": 7,
+    "base_total": 24,
+    "unified_default": 18,
+    "unified_total": 25,
+    "listed_default": 17
+  },
+  "templates": {
+    "rules_chars": 1537,
+    "skill_chars": 1742,
+    "prompts": [
+      {
+        "name": "investigate",
+        "chars": 655
+      },
+      {
+        "name": "hypothesize",
+        "chars": 614
+      },
+      {
+        "name": "experiment",
+        "chars": 715
+      },
+      {
+        "name": "verify",
+        "chars": 605
+      },
+      {
+        "name": "record",
+        "chars": 700
+      }
+    ]
+  },
+  "doctor": {
+    "ok": true,
+    "checks": [
+      {
+        "id": "node",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "v26.15.1 on win32/x64"
+      },
+      {
+        "id": "sqlite",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "node:sqlite 3.54.1"
+      },
+      {
+        "id": "cwd_writable",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "D:\\Rive clone: write probe succeeded"
+      },
+      {
+        "id": "store",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "schema 2, integrity ok, 6 evidence, 0 claims"
+      },
+      {
+        "id": "store_dir_writable",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "D:\\Rive clone\\.ultimate-rea: write probe succeeded"
+      },
+      {
+        "id": "isolation",
+        "status": "warning",
+        "required": false,
+        "satisfied": false,
+        "detail": "Reduced isolation: no usable OS sandbox backend was detected on this host. Policy path checks, resource limits and the Node-scope network monitor remain active, but they are not an operating-system security boundary."
+      },
+      {
+        "id": "python",
+        "status": "ok",
+        "required": false,
+        "satisfied": true,
+        "detail": "Python 3.14.11 (C:\\Python314\\python.exe)"
+      },
+      {
+        "id": "provider:z3",
+        "status": "missing",
+        "required": false,
+        "satisfied": false,
+        "detail": "z3 Python package not importable"
+      },
+      {
+        "id": "provider:capstone",
+        "status": "missing",
+        "required": false,
+        "satisfied": false,
+        "detail": "capstone Python package not importable"
+      },
+      {
+        "id": "provider:unicorn",
+        "status": "missing",
+        "required": false,
+        "satisfied": false,
+        "detail": "unicorn Python package not importable"
+      },
+      {
+        "id": "provider:frida",
+        "status": "missing",
+        "required": false,
+        "satisfied": false,
+        "detail": "frida Python package not importable (optional observers)"
+      },
+      {
+        "id": "provider:ghidra",
+        "status": "ok",
+        "required": false,
+        "satisfied": true,
+        "detail": "Ghidra 12.2 at C:\\tools\\ghidra\\ghidra_12.2_PUBLIC"
+      },
+      {
+        "id": "unified_entry",
+        "status": "ok",
+        "required": true,
+        "satisfied": true,
+        "detail": "rea entry dispatches Ultimate commands and stock bridge (32 allowlisted stock commands, stock compiled runtime present)"
+      }
+    ],
+    "providers": {
+      "z3": false,
+      "capstone": false,
+      "unicorn": false,
+      "frida": false,
+      "ghidra": true
+    },
+    "isolation": {
+      "os_sandbox": false,
+      "detail": "Reduced isolation: no usable OS sandbox backend was detected on this host. Policy path checks, resource limits and the Node-scope network monitor remain active, but they are not an operating-system security boundary."
+    },
+    "next_steps": [
+      "Reduced isolation: no OS sandbox backend was detected. Enable Windows Sandbox or Hyper-V (or start a container runtime), and keep --execute-targets off unless the target is trusted; the Node-scope network monitor is not an OS sandbox.",
+      "Install the Z3 Python package: python -m pip install z3-solver",
+      "Install the emulation packages: python -m pip install capstone unicorn",
+      "Optional native observers: python -m pip install frida",
+      "List default tools: node D:\\REA\\ultimate\\cli.mjs tools list",
+      "Start the stdio MCP server: node D:\\REA\\ultimate\\cli.mjs serve --store D:\\Rive clone\\.ultimate-rea\\knowledge.db",
+      "Start the unified stdio MCP server (Ultimate + rea_stock bridge): node D:\\REA\\ultimate\\cli.mjs serve --profile unified --store D:\\Rive clone\\.ultimate-rea\\knowledge.db"
+    ]
+  },
+  "store": {
+    "exists": true,
+    "status": "healthy",
+    "schema_version": 2,
+    "integrity": "ok",
+    "journal_mode": "wal",
+    "evidence": 6,
+    "claims": 0
+  }
+}

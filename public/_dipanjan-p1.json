@@ -1,0 +1,5006 @@
+{
+ "version": 2,
+ "name": "Dipanjan Datta",
+ "artboard": {
+  "width": 600,
+  "height": 600,
+  "originX": 0,
+  "originY": 0,
+  "fill": "#FDF9F0",
+  "binds": [],
+  "children": [
+   "txfpsbz",
+   "txfosbz",
+   "txfnsbz",
+   "txfmsbz",
+   "txflsbz",
+   "txfksbz",
+   "sfjsbz",
+   "sfdsbz",
+   "sf7sbz",
+   "sf1sbz",
+   "setsbz",
+   "sensbz",
+   "sefsbz",
+   "se7sbz",
+   "sdzsbz",
+   "sdrsbz",
+   "sdjsbz",
+   "sdbsbz",
+   "sd3sbz",
+   "sctsbz",
+   "scgsbz",
+   "sc2sbz",
+   "sbpsbz",
+   "sb5sbz",
+   "sawsbz",
+   "saosbz",
+   "sacsbz",
+   "s9tsbz",
+   "s9nsbz",
+   "s9hsbz",
+   "s97sbz",
+   "s8xsbz",
+   "s8nsbz",
+   "s8esbz",
+   "s85sbz",
+   "s7zsbz",
+   "s7tsbz",
+   "s7nsbz",
+   "s7hsbz",
+   "s7bsbz",
+   "s75sbz",
+   "s6xsbz",
+   "s6psbz",
+   "s6hsbz",
+   "s66sbz",
+   "s5ysbz",
+   "s5jsbz",
+   "s5bsbz",
+   "s53sbz",
+   "s4tsbz",
+   "s4jsbz",
+   "s43sbz",
+   "s3rsbz",
+   "s3isbz",
+   "s38sbz",
+   "s2ysbz",
+   "s2nsbz",
+   "s2csbz",
+   "s1usbz",
+   "s1ksbz",
+   "s1asbz",
+   "s10sbz",
+   "sosbz",
+   "sfsbz"
+  ]
+ },
+ "nodes": {
+  "sfsbz": {
+   "id": "sfsbz",
+   "type": "shape",
+   "name": "Panel",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path4sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v5sbz",
+       "type": "mirrored",
+       "x": 286,
+       "y": 62,
+       "rotation": 0.05,
+       "distance": 86
+      },
+      {
+       "id": "v6sbz",
+       "type": "mirrored",
+       "x": 452,
+       "y": 40,
+       "rotation": 0.42,
+       "distance": 66
+      },
+      {
+       "id": "v7sbz",
+       "type": "mirrored",
+       "x": 556,
+       "y": 112,
+       "rotation": 1.28,
+       "distance": 62
+      },
+      {
+       "id": "v8sbz",
+       "type": "mirrored",
+       "x": 580,
+       "y": 290,
+       "rotation": 1.57,
+       "distance": 96
+      },
+      {
+       "id": "v9sbz",
+       "type": "mirrored",
+       "x": 548,
+       "y": 470,
+       "rotation": 2.24,
+       "distance": 70
+      },
+      {
+       "id": "vasbz",
+       "type": "mirrored",
+       "x": 452,
+       "y": 566,
+       "rotation": 2.99,
+       "distance": 76
+      },
+      {
+       "id": "vbsbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 584,
+       "rotation": 3.5,
+       "distance": 88
+      },
+      {
+       "id": "vcsbz",
+       "type": "mirrored",
+       "x": 176,
+       "y": 512,
+       "rotation": 4.02,
+       "distance": 66
+      },
+      {
+       "id": "vdsbz",
+       "type": "mirrored",
+       "x": 152,
+       "y": 338,
+       "rotation": 4.61,
+       "distance": 92
+      },
+      {
+       "id": "vesbz",
+       "type": "mirrored",
+       "x": 190,
+       "y": 150,
+       "rotation": 5.16,
+       "distance": 74
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f3sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s2sbz",
+      "type": "solid",
+      "color": "#7A78FF"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sosbz": {
+   "id": "sosbz",
+   "type": "shape",
+   "name": "Squiggle",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathisbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vjsbz",
+       "type": "mirrored",
+       "x": 52,
+       "y": 470,
+       "rotation": 0.2,
+       "distance": 18
+      },
+      {
+       "id": "vksbz",
+       "type": "mirrored",
+       "x": 124,
+       "y": 440,
+       "rotation": -0.35,
+       "distance": 24
+      },
+      {
+       "id": "vlsbz",
+       "type": "mirrored",
+       "x": 160,
+       "y": 474,
+       "rotation": 1.2,
+       "distance": 18
+      },
+      {
+       "id": "vmsbz",
+       "type": "mirrored",
+       "x": 116,
+       "y": 488,
+       "rotation": 2.2,
+       "distance": 14
+      },
+      {
+       "id": "vnsbz",
+       "type": "mirrored",
+       "x": 82,
+       "y": 482,
+       "rotation": 3.4,
+       "distance": 10
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fhsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sgsbz",
+      "type": "solid",
+      "color": "#FFB23F"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s10sbz": {
+   "id": "s10sbz",
+   "type": "shape",
+   "name": "Hoodie",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathrsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vssbz",
+       "type": "mirrored",
+       "x": 22,
+       "y": 604,
+       "rotation": 4.72,
+       "distance": 34
+      },
+      {
+       "id": "vtsbz",
+       "type": "mirrored",
+       "x": 44,
+       "y": 500,
+       "rotation": 4.42,
+       "distance": 52
+      },
+      {
+       "id": "vusbz",
+       "type": "mirrored",
+       "x": 112,
+       "y": 418,
+       "rotation": 3.72,
+       "distance": 46
+      },
+      {
+       "id": "vvsbz",
+       "type": "mirrored",
+       "x": 196,
+       "y": 368,
+       "rotation": 3.2,
+       "distance": 40
+      },
+      {
+       "id": "vwsbz",
+       "type": "mirrored",
+       "x": 350,
+       "y": 340,
+       "rotation": 4.71,
+       "distance": 70
+      },
+      {
+       "id": "vxsbz",
+       "type": "mirrored",
+       "x": 488,
+       "y": 386,
+       "rotation": 0.26,
+       "distance": 46
+      },
+      {
+       "id": "vysbz",
+       "type": "mirrored",
+       "x": 560,
+       "y": 478,
+       "rotation": 0.68,
+       "distance": 56
+      },
+      {
+       "id": "vzsbz",
+       "type": "mirrored",
+       "x": 580,
+       "y": 604,
+       "rotation": 1.57,
+       "distance": 30
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fqsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "spsbz",
+      "type": "solid",
+      "color": "#FF6D38"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s1asbz": {
+   "id": "s1asbz",
+   "type": "shape",
+   "name": "Hoodie fold L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path13sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v14sbz",
+       "type": "mirrored",
+       "x": 96,
+       "y": 604,
+       "rotation": 4.71,
+       "distance": 24
+      },
+      {
+       "id": "v15sbz",
+       "type": "mirrored",
+       "x": 104,
+       "y": 512,
+       "rotation": 4.35,
+       "distance": 34
+      },
+      {
+       "id": "v16sbz",
+       "type": "mirrored",
+       "x": 160,
+       "y": 458,
+       "rotation": 3.6,
+       "distance": 30
+      },
+      {
+       "id": "v17sbz",
+       "type": "mirrored",
+       "x": 236,
+       "y": 470,
+       "rotation": 0.4,
+       "distance": 30
+      },
+      {
+       "id": "v18sbz",
+       "type": "mirrored",
+       "x": 262,
+       "y": 560,
+       "rotation": 1.1,
+       "distance": 30
+      },
+      {
+       "id": "v19sbz",
+       "type": "mirrored",
+       "x": 244,
+       "y": 604,
+       "rotation": 1.57,
+       "distance": 22
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f12sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s11sbz",
+      "type": "solid",
+      "color": "#E0522A"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s1ksbz": {
+   "id": "s1ksbz",
+   "type": "shape",
+   "name": "Hoodie fold R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path1dsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v1esbz",
+       "type": "mirrored",
+       "x": 430,
+       "y": 470,
+       "rotation": -0.5,
+       "distance": 28
+      },
+      {
+       "id": "v1fsbz",
+       "type": "mirrored",
+       "x": 486,
+       "y": 432,
+       "rotation": 0.15,
+       "distance": 24
+      },
+      {
+       "id": "v1gsbz",
+       "type": "mirrored",
+       "x": 546,
+       "y": 492,
+       "rotation": 0.85,
+       "distance": 22
+      },
+      {
+       "id": "v1hsbz",
+       "type": "mirrored",
+       "x": 548,
+       "y": 556,
+       "rotation": 1.7,
+       "distance": 18
+      },
+      {
+       "id": "v1isbz",
+       "type": "mirrored",
+       "x": 488,
+       "y": 540,
+       "rotation": 2.6,
+       "distance": 26
+      },
+      {
+       "id": "v1jsbz",
+       "type": "mirrored",
+       "x": 444,
+       "y": 506,
+       "rotation": 3.1,
+       "distance": 22
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f1csbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s1bsbz",
+      "type": "solid",
+      "color": "#FF8A4D"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s1usbz": {
+   "id": "s1usbz",
+   "type": "shape",
+   "name": "Tee",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path1nsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v1osbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 436,
+       "rotation": 0.1,
+       "distance": 26
+      },
+      {
+       "id": "v1psbz",
+       "type": "mirrored",
+       "x": 404,
+       "y": 440,
+       "rotation": 0.5,
+       "distance": 22
+      },
+      {
+       "id": "v1qsbz",
+       "type": "mirrored",
+       "x": 436,
+       "y": 520,
+       "rotation": 1.2,
+       "distance": 26
+      },
+      {
+       "id": "v1rsbz",
+       "type": "mirrored",
+       "x": 420,
+       "y": 604,
+       "rotation": 1.57,
+       "distance": 20
+      },
+      {
+       "id": "v1ssbz",
+       "type": "mirrored",
+       "x": 296,
+       "y": 604,
+       "rotation": 1.57,
+       "distance": 24
+      },
+      {
+       "id": "v1tsbz",
+       "type": "mirrored",
+       "x": 270,
+       "y": 520,
+       "rotation": 2.1,
+       "distance": 26
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f1msbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s1lsbz",
+      "type": "solid",
+      "color": "#2B2028"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s2csbz": {
+   "id": "s2csbz",
+   "type": "shape",
+   "name": "Hair back",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path1zsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v20sbz",
+       "type": "mirrored",
+       "x": 232,
+       "y": 306,
+       "rotation": 2.5,
+       "distance": 26
+      },
+      {
+       "id": "v21sbz",
+       "type": "mirrored",
+       "x": 196,
+       "y": 236,
+       "rotation": 3.55,
+       "distance": 30
+      },
+      {
+       "id": "v22sbz",
+       "type": "mirrored",
+       "x": 214,
+       "y": 140,
+       "rotation": 4.25,
+       "distance": 40
+      },
+      {
+       "id": "v23sbz",
+       "type": "mirrored",
+       "x": 276,
+       "y": 76,
+       "rotation": 4.9,
+       "distance": 40
+      },
+      {
+       "id": "v24sbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 40,
+       "rotation": 5.6,
+       "distance": 44
+      },
+      {
+       "id": "v25sbz",
+       "type": "mirrored",
+       "x": 452,
+       "y": 52,
+       "rotation": 6.2,
+       "distance": 38
+      },
+      {
+       "id": "v26sbz",
+       "type": "mirrored",
+       "x": 518,
+       "y": 114,
+       "rotation": 0.25,
+       "distance": 40
+      },
+      {
+       "id": "v27sbz",
+       "type": "mirrored",
+       "x": 542,
+       "y": 196,
+       "rotation": 0.85,
+       "distance": 38
+      },
+      {
+       "id": "v28sbz",
+       "type": "mirrored",
+       "x": 524,
+       "y": 274,
+       "rotation": 1.5,
+       "distance": 32
+      },
+      {
+       "id": "v29sbz",
+       "type": "mirrored",
+       "x": 486,
+       "y": 330,
+       "rotation": 2.1,
+       "distance": 26
+      },
+      {
+       "id": "v2asbz",
+       "type": "mirrored",
+       "x": 448,
+       "y": 344,
+       "rotation": 2.8,
+       "distance": 22
+      },
+      {
+       "id": "v2bsbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 348,
+       "rotation": 3.14,
+       "distance": 50
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f1wsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s1vsbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "st1ysbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s1xsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s2nsbz": {
+   "id": "s2nsbz",
+   "type": "shape",
+   "name": "Tuft L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path2hsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v2isbz",
+       "type": "mirrored",
+       "x": 206,
+       "y": 190,
+       "rotation": 3.6,
+       "distance": 14
+      },
+      {
+       "id": "v2jsbz",
+       "type": "mirrored",
+       "x": 186,
+       "y": 158,
+       "rotation": 4,
+       "distance": 18
+      },
+      {
+       "id": "v2ksbz",
+       "type": "mirrored",
+       "x": 204,
+       "y": 128,
+       "rotation": 4.7,
+       "distance": 14
+      },
+      {
+       "id": "v2lsbz",
+       "type": "mirrored",
+       "x": 232,
+       "y": 140,
+       "rotation": 5.4,
+       "distance": 12
+      },
+      {
+       "id": "v2msbz",
+       "type": "mirrored",
+       "x": 234,
+       "y": 172,
+       "rotation": 0.3,
+       "distance": 12
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f2esbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s2dsbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "st2gsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s2fsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s2ysbz": {
+   "id": "s2ysbz",
+   "type": "shape",
+   "name": "Tuft R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path2ssbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v2tsbz",
+       "type": "mirrored",
+       "x": 520,
+       "y": 122,
+       "rotation": -0.5,
+       "distance": 16
+      },
+      {
+       "id": "v2usbz",
+       "type": "mirrored",
+       "x": 552,
+       "y": 108,
+       "rotation": -0.2,
+       "distance": 16
+      },
+      {
+       "id": "v2vsbz",
+       "type": "mirrored",
+       "x": 572,
+       "y": 140,
+       "rotation": 0.6,
+       "distance": 14
+      },
+      {
+       "id": "v2wsbz",
+       "type": "mirrored",
+       "x": 556,
+       "y": 176,
+       "rotation": 1.5,
+       "distance": 12
+      },
+      {
+       "id": "v2xsbz",
+       "type": "mirrored",
+       "x": 532,
+       "y": 162,
+       "rotation": 2.6,
+       "distance": 12
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f2psbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s2osbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "st2rsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s2qsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s38sbz": {
+   "id": "s38sbz",
+   "type": "shape",
+   "name": "Tuft top",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path33sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v34sbz",
+       "type": "mirrored",
+       "x": 330,
+       "y": 52,
+       "rotation": 4.4,
+       "distance": 14
+      },
+      {
+       "id": "v35sbz",
+       "type": "mirrored",
+       "x": 352,
+       "y": 18,
+       "rotation": 4.9,
+       "distance": 16
+      },
+      {
+       "id": "v36sbz",
+       "type": "mirrored",
+       "x": 392,
+       "y": 22,
+       "rotation": 5.7,
+       "distance": 14
+      },
+      {
+       "id": "v37sbz",
+       "type": "mirrored",
+       "x": 394,
+       "y": 50,
+       "rotation": 0.2,
+       "distance": 12
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f30sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s2zsbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "st32sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s31sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s3isbz": {
+   "id": "s3isbz",
+   "type": "shape",
+   "name": "Hair sheen 1",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path3bsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v3csbz",
+       "type": "mirrored",
+       "x": 262,
+       "y": 150,
+       "rotation": 4.45,
+       "distance": 16
+      },
+      {
+       "id": "v3dsbz",
+       "type": "mirrored",
+       "x": 292,
+       "y": 96,
+       "rotation": 4.9,
+       "distance": 20
+      },
+      {
+       "id": "v3esbz",
+       "type": "mirrored",
+       "x": 348,
+       "y": 66,
+       "rotation": 5.55,
+       "distance": 18
+      },
+      {
+       "id": "v3fsbz",
+       "type": "mirrored",
+       "x": 332,
+       "y": 84,
+       "rotation": 4,
+       "distance": 14
+      },
+      {
+       "id": "v3gsbz",
+       "type": "mirrored",
+       "x": 286,
+       "y": 122,
+       "rotation": 4.45,
+       "distance": 14
+      },
+      {
+       "id": "v3hsbz",
+       "type": "mirrored",
+       "x": 270,
+       "y": 158,
+       "rotation": 4.45,
+       "distance": 8
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f3asbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s39sbz",
+      "type": "solid",
+      "color": "#8C4B49"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s3rsbz": {
+   "id": "s3rsbz",
+   "type": "shape",
+   "name": "Hair sheen 2",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path3lsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v3msbz",
+       "type": "mirrored",
+       "x": 470,
+       "y": 92,
+       "rotation": 0.5,
+       "distance": 14
+      },
+      {
+       "id": "v3nsbz",
+       "type": "mirrored",
+       "x": 506,
+       "y": 132,
+       "rotation": 0.95,
+       "distance": 18
+      },
+      {
+       "id": "v3osbz",
+       "type": "mirrored",
+       "x": 516,
+       "y": 190,
+       "rotation": 1.4,
+       "distance": 16
+      },
+      {
+       "id": "v3psbz",
+       "type": "mirrored",
+       "x": 504,
+       "y": 164,
+       "rotation": 0.9,
+       "distance": 12
+      },
+      {
+       "id": "v3qsbz",
+       "type": "mirrored",
+       "x": 480,
+       "y": 118,
+       "rotation": 0.5,
+       "distance": 10
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f3ksbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s3jsbz",
+      "type": "solid",
+      "color": "#8C4B49"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s43sbz": {
+   "id": "s43sbz",
+   "type": "shape",
+   "name": "Neck",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path3wsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v3xsbz",
+       "type": "mirrored",
+       "x": 314,
+       "y": 286,
+       "rotation": 0.1,
+       "distance": 20
+      },
+      {
+       "id": "v3ysbz",
+       "type": "mirrored",
+       "x": 392,
+       "y": 288,
+       "rotation": 0.3,
+       "distance": 18
+      },
+      {
+       "id": "v3zsbz",
+       "type": "mirrored",
+       "x": 406,
+       "y": 370,
+       "rotation": 1.3,
+       "distance": 22
+      },
+      {
+       "id": "v40sbz",
+       "type": "mirrored",
+       "x": 372,
+       "y": 400,
+       "rotation": 1.9,
+       "distance": 20
+      },
+      {
+       "id": "v41sbz",
+       "type": "mirrored",
+       "x": 326,
+       "y": 396,
+       "rotation": 2.6,
+       "distance": 20
+      },
+      {
+       "id": "v42sbz",
+       "type": "mirrored",
+       "x": 304,
+       "y": 360,
+       "rotation": 3.6,
+       "distance": 20
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f3tsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s3ssbz",
+      "type": "solid",
+      "color": "#D4814A"
+     },
+     "feather": null
+    },
+    {
+     "id": "st3vsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s3usbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s4jsbz": {
+   "id": "s4jsbz",
+   "type": "shape",
+   "name": "Hood lining",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path48sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v49sbz",
+       "type": "mirrored",
+       "x": 140,
+       "y": 430,
+       "rotation": 5.2,
+       "distance": 26
+      },
+      {
+       "id": "v4asbz",
+       "type": "mirrored",
+       "x": 196,
+       "y": 372,
+       "rotation": 3.9,
+       "distance": 34
+      },
+      {
+       "id": "v4bsbz",
+       "type": "mirrored",
+       "x": 276,
+       "y": 344,
+       "rotation": 3.3,
+       "distance": 30
+      },
+      {
+       "id": "v4csbz",
+       "type": "mirrored",
+       "x": 396,
+       "y": 348,
+       "rotation": 0.15,
+       "distance": 30
+      },
+      {
+       "id": "v4dsbz",
+       "type": "mirrored",
+       "x": 478,
+       "y": 392,
+       "rotation": 0.9,
+       "distance": 28
+      },
+      {
+       "id": "v4esbz",
+       "type": "mirrored",
+       "x": 500,
+       "y": 440,
+       "rotation": 1.75,
+       "distance": 24
+      },
+      {
+       "id": "v4fsbz",
+       "type": "mirrored",
+       "x": 436,
+       "y": 452,
+       "rotation": 2.7,
+       "distance": 26
+      },
+      {
+       "id": "v4gsbz",
+       "type": "mirrored",
+       "x": 356,
+       "y": 468,
+       "rotation": 3.14,
+       "distance": 26
+      },
+      {
+       "id": "v4hsbz",
+       "type": "mirrored",
+       "x": 272,
+       "y": 462,
+       "rotation": 3.6,
+       "distance": 26
+      },
+      {
+       "id": "v4isbz",
+       "type": "mirrored",
+       "x": 200,
+       "y": 450,
+       "rotation": 4.2,
+       "distance": 22
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f45sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s44sbz",
+      "type": "solid",
+      "color": "#F5506B"
+     },
+     "feather": null
+    },
+    {
+     "id": "st47sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s46sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s4tsbz": {
+   "id": "s4tsbz",
+   "type": "shape",
+   "name": "Strap L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path4osbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v4psbz",
+       "type": "mirrored",
+       "x": 146,
+       "y": 470,
+       "rotation": 1.05,
+       "distance": 20
+      },
+      {
+       "id": "v4qsbz",
+       "type": "mirrored",
+       "x": 186,
+       "y": 446,
+       "rotation": 0.55,
+       "distance": 18
+      },
+      {
+       "id": "v4rsbz",
+       "type": "mirrored",
+       "x": 262,
+       "y": 604,
+       "rotation": 1.15,
+       "distance": 30
+      },
+      {
+       "id": "v4ssbz",
+       "type": "mirrored",
+       "x": 196,
+       "y": 604,
+       "rotation": 1.5,
+       "distance": 20
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f4lsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s4ksbz",
+      "type": "solid",
+      "color": "#372A40"
+     },
+     "feather": null
+    },
+    {
+     "id": "st4nsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s4msbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s53sbz": {
+   "id": "s53sbz",
+   "type": "shape",
+   "name": "Strap R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path4ysbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v4zsbz",
+       "type": "mirrored",
+       "x": 470,
+       "y": 478,
+       "rotation": -0.35,
+       "distance": 18
+      },
+      {
+       "id": "v50sbz",
+       "type": "mirrored",
+       "x": 514,
+       "y": 498,
+       "rotation": 0.4,
+       "distance": 18
+      },
+      {
+       "id": "v51sbz",
+       "type": "mirrored",
+       "x": 470,
+       "y": 604,
+       "rotation": 1.25,
+       "distance": 26
+      },
+      {
+       "id": "v52sbz",
+       "type": "mirrored",
+       "x": 412,
+       "y": 604,
+       "rotation": 1.85,
+       "distance": 20
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f4vsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s4usbz",
+      "type": "solid",
+      "color": "#372A40"
+     },
+     "feather": null
+    },
+    {
+     "id": "st4xsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s4wsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s5bsbz": {
+   "id": "s5bsbz",
+   "type": "shape",
+   "name": "Buckle L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 196,
+   "y": 520,
+   "rotation": 0.3141592653589793,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p58sbz",
+     "type": "rect",
+     "name": "Path",
+     "width": 30,
+     "height": 18,
+     "originX": 0.5,
+     "originY": 0.5,
+     "cornerRadiusTL": 4,
+     "cornerRadiusTR": 4,
+     "cornerRadiusBL": 4,
+     "cornerRadiusBR": 4,
+     "linkCornerRadius": true
+    }
+   ],
+   "paints": [
+    {
+     "id": "f55sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s54sbz",
+      "type": "solid",
+      "color": "#9C8CE0"
+     },
+     "feather": null
+    },
+    {
+     "id": "st57sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 3.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s56sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s5jsbz": {
+   "id": "s5jsbz",
+   "type": "shape",
+   "name": "Buckle R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 477,
+   "y": 512,
+   "rotation": -0.17453292519943295,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p5gsbz",
+     "type": "rect",
+     "name": "Path",
+     "width": 30,
+     "height": 18,
+     "originX": 0.5,
+     "originY": 0.5,
+     "cornerRadiusTL": 4,
+     "cornerRadiusTR": 4,
+     "cornerRadiusBL": 4,
+     "cornerRadiusBR": 4,
+     "linkCornerRadius": true
+    }
+   ],
+   "paints": [
+    {
+     "id": "f5dsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s5csbz",
+      "type": "solid",
+      "color": "#9C8CE0"
+     },
+     "feather": null
+    },
+    {
+     "id": "st5fsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 3.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s5esbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s5ysbz": {
+   "id": "s5ysbz",
+   "type": "shape",
+   "name": "Head",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path5osbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v5psbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 132,
+       "rotation": 3.6,
+       "distance": 26
+      },
+      {
+       "id": "v5qsbz",
+       "type": "mirrored",
+       "x": 284,
+       "y": 198,
+       "rotation": 3.4,
+       "distance": 24
+      },
+      {
+       "id": "v5rsbz",
+       "type": "mirrored",
+       "x": 292,
+       "y": 250,
+       "rotation": 2.3,
+       "distance": 22
+      },
+      {
+       "id": "v5ssbz",
+       "type": "mirrored",
+       "x": 344,
+       "y": 300,
+       "rotation": 1.9,
+       "distance": 24
+      },
+      {
+       "id": "v5tsbz",
+       "type": "mirrored",
+       "x": 394,
+       "y": 274,
+       "rotation": 0.9,
+       "distance": 24
+      },
+      {
+       "id": "v5usbz",
+       "type": "mirrored",
+       "x": 426,
+       "y": 226,
+       "rotation": 0.3,
+       "distance": 24
+      },
+      {
+       "id": "v5vsbz",
+       "type": "mirrored",
+       "x": 434,
+       "y": 160,
+       "rotation": 5.3,
+       "distance": 26
+      },
+      {
+       "id": "v5wsbz",
+       "type": "mirrored",
+       "x": 396,
+       "y": 104,
+       "rotation": 4.5,
+       "distance": 26
+      },
+      {
+       "id": "v5xsbz",
+       "type": "mirrored",
+       "x": 340,
+       "y": 92,
+       "rotation": 4.1,
+       "distance": 24
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f5lsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s5ksbz",
+      "type": "solid",
+      "color": "#F0A868"
+     },
+     "feather": null
+    },
+    {
+     "id": "st5nsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s5msbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s66sbz": {
+   "id": "s66sbz",
+   "type": "shape",
+   "name": "Cheek shade",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path61sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v62sbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 196,
+       "rotation": 3.3,
+       "distance": 16
+      },
+      {
+       "id": "v63sbz",
+       "type": "mirrored",
+       "x": 286,
+       "y": 226,
+       "rotation": 2.6,
+       "distance": 12
+      },
+      {
+       "id": "v64sbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 244,
+       "rotation": 2,
+       "distance": 10
+      },
+      {
+       "id": "v65sbz",
+       "type": "mirrored",
+       "x": 306,
+       "y": 222,
+       "rotation": 3.2,
+       "distance": 10
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f60sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s5zsbz",
+      "type": "solid",
+      "color": "#E39058"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s6hsbz": {
+   "id": "s6hsbz",
+   "type": "shape",
+   "name": "Ear",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path6bsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v6csbz",
+       "type": "mirrored",
+       "x": 278,
+       "y": 196,
+       "rotation": 3.4,
+       "distance": 8
+      },
+      {
+       "id": "v6dsbz",
+       "type": "mirrored",
+       "x": 262,
+       "y": 192,
+       "rotation": 3,
+       "distance": 8
+      },
+      {
+       "id": "v6esbz",
+       "type": "mirrored",
+       "x": 258,
+       "y": 210,
+       "rotation": 1.9,
+       "distance": 8
+      },
+      {
+       "id": "v6fsbz",
+       "type": "mirrored",
+       "x": 270,
+       "y": 226,
+       "rotation": 1.5,
+       "distance": 8
+      },
+      {
+       "id": "v6gsbz",
+       "type": "mirrored",
+       "x": 286,
+       "y": 222,
+       "rotation": 1.2,
+       "distance": 6
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f68sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s67sbz",
+      "type": "solid",
+      "color": "#F0A868"
+     },
+     "feather": null
+    },
+    {
+     "id": "st6asbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s69sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "s6psbz": {
+   "id": "s6psbz",
+   "type": "shape",
+   "name": "Ear inner",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path6ksbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v6lsbz",
+       "type": "mirrored",
+       "x": 272,
+       "y": 202,
+       "rotation": 2.6,
+       "distance": 6
+      },
+      {
+       "id": "v6msbz",
+       "type": "mirrored",
+       "x": 266,
+       "y": 210,
+       "rotation": 2,
+       "distance": 5
+      },
+      {
+       "id": "v6nsbz",
+       "type": "mirrored",
+       "x": 274,
+       "y": 218,
+       "rotation": 1.6,
+       "distance": 5
+      },
+      {
+       "id": "v6osbz",
+       "type": "mirrored",
+       "x": 278,
+       "y": 210,
+       "rotation": 3,
+       "distance": 4
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f6jsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s6isbz",
+      "type": "solid",
+      "color": "#D4814A"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s6xsbz": {
+   "id": "s6xsbz",
+   "type": "shape",
+   "name": "Eye L white",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path6ssbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v6tsbz",
+       "type": "mirrored",
+       "x": 304,
+       "y": 176,
+       "rotation": 0.2,
+       "distance": 8
+      },
+      {
+       "id": "v6usbz",
+       "type": "mirrored",
+       "x": 318,
+       "y": 166,
+       "rotation": 5.6,
+       "distance": 6
+      },
+      {
+       "id": "v6vsbz",
+       "type": "mirrored",
+       "x": 336,
+       "y": 168,
+       "rotation": 0.1,
+       "distance": 7
+      },
+      {
+       "id": "v6wsbz",
+       "type": "mirrored",
+       "x": 320,
+       "y": 180,
+       "rotation": 3.4,
+       "distance": 6
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f6rsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s6qsbz",
+      "type": "solid",
+      "color": "#FFF8F0"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s75sbz": {
+   "id": "s75sbz",
+   "type": "shape",
+   "name": "Eye R white",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path70sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v71sbz",
+       "type": "mirrored",
+       "x": 382,
+       "y": 172,
+       "rotation": 0.15,
+       "distance": 8
+      },
+      {
+       "id": "v72sbz",
+       "type": "mirrored",
+       "x": 398,
+       "y": 162,
+       "rotation": 5.55,
+       "distance": 7
+      },
+      {
+       "id": "v73sbz",
+       "type": "mirrored",
+       "x": 418,
+       "y": 166,
+       "rotation": 0.1,
+       "distance": 8
+      },
+      {
+       "id": "v74sbz",
+       "type": "mirrored",
+       "x": 400,
+       "y": 178,
+       "rotation": 3.5,
+       "distance": 7
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f6zsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s6ysbz",
+      "type": "solid",
+      "color": "#FFF8F0"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s7bsbz": {
+   "id": "s7bsbz",
+   "type": "shape",
+   "name": "Iris L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 322,
+   "y": 172,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p78sbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 11,
+     "height": 12,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f77sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s76sbz",
+      "type": "solid",
+      "color": "#4A2A1C"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s7hsbz": {
+   "id": "s7hsbz",
+   "type": "shape",
+   "name": "Iris R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 402,
+   "y": 170,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p7esbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 12,
+     "height": 13,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f7dsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s7csbz",
+      "type": "solid",
+      "color": "#4A2A1C"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s7nsbz": {
+   "id": "s7nsbz",
+   "type": "shape",
+   "name": "Pupil L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 322,
+   "y": 172,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p7ksbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 6,
+     "height": 7,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f7jsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s7isbz",
+      "type": "solid",
+      "color": "#1A0F0C"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s7tsbz": {
+   "id": "s7tsbz",
+   "type": "shape",
+   "name": "Pupil R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 402,
+   "y": 170,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p7qsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 6,
+     "height": 7,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f7psbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s7osbz",
+      "type": "solid",
+      "color": "#1A0F0C"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s7zsbz": {
+   "id": "s7zsbz",
+   "type": "shape",
+   "name": "Glint L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 325,
+   "y": 169,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p7wsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 3.4,
+     "height": 3.4,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f7vsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s7usbz",
+      "type": "solid",
+      "color": "#FFFFFF"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s85sbz": {
+   "id": "s85sbz",
+   "type": "shape",
+   "name": "Glint R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 405,
+   "y": 167,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p82sbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 3.6,
+     "height": 3.6,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f81sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s80sbz",
+      "type": "solid",
+      "color": "#FFFFFF"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s8esbz": {
+   "id": "s8esbz",
+   "type": "shape",
+   "name": "Lid L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path88sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v89sbz",
+       "type": "mirrored",
+       "x": 300,
+       "y": 175,
+       "rotation": 0.35,
+       "distance": 10
+      },
+      {
+       "id": "v8asbz",
+       "type": "mirrored",
+       "x": 316,
+       "y": 162,
+       "rotation": 5.7,
+       "distance": 9
+      },
+      {
+       "id": "v8bsbz",
+       "type": "mirrored",
+       "x": 340,
+       "y": 166,
+       "rotation": 0.25,
+       "distance": 9
+      },
+      {
+       "id": "v8csbz",
+       "type": "mirrored",
+       "x": 326,
+       "y": 162,
+       "rotation": 3.6,
+       "distance": 6
+      },
+      {
+       "id": "v8dsbz",
+       "type": "mirrored",
+       "x": 310,
+       "y": 168,
+       "rotation": 3.7,
+       "distance": 6
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f87sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s86sbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s8nsbz": {
+   "id": "s8nsbz",
+   "type": "shape",
+   "name": "Lid R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path8hsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v8isbz",
+       "type": "mirrored",
+       "x": 378,
+       "y": 171,
+       "rotation": 0.3,
+       "distance": 10
+      },
+      {
+       "id": "v8jsbz",
+       "type": "mirrored",
+       "x": 398,
+       "y": 158,
+       "rotation": 5.6,
+       "distance": 10
+      },
+      {
+       "id": "v8ksbz",
+       "type": "mirrored",
+       "x": 422,
+       "y": 165,
+       "rotation": 0.25,
+       "distance": 9
+      },
+      {
+       "id": "v8lsbz",
+       "type": "mirrored",
+       "x": 404,
+       "y": 159,
+       "rotation": 3.6,
+       "distance": 7
+      },
+      {
+       "id": "v8msbz",
+       "type": "mirrored",
+       "x": 386,
+       "y": 166,
+       "rotation": 3.7,
+       "distance": 6
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f8gsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s8fsbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s8xsbz": {
+   "id": "s8xsbz",
+   "type": "shape",
+   "name": "Brow L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path8qsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v8rsbz",
+       "type": "mirrored",
+       "x": 296,
+       "y": 158,
+       "rotation": 0.15,
+       "distance": 8
+      },
+      {
+       "id": "v8ssbz",
+       "type": "mirrored",
+       "x": 316,
+       "y": 144,
+       "rotation": 5.75,
+       "distance": 9
+      },
+      {
+       "id": "v8tsbz",
+       "type": "mirrored",
+       "x": 344,
+       "y": 146,
+       "rotation": 0.15,
+       "distance": 9
+      },
+      {
+       "id": "v8usbz",
+       "type": "mirrored",
+       "x": 346,
+       "y": 154,
+       "rotation": 3.2,
+       "distance": 6
+      },
+      {
+       "id": "v8vsbz",
+       "type": "mirrored",
+       "x": 314,
+       "y": 152,
+       "rotation": 3.9,
+       "distance": 6
+      },
+      {
+       "id": "v8wsbz",
+       "type": "mirrored",
+       "x": 299,
+       "y": 162,
+       "rotation": 3.9,
+       "distance": 4
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f8psbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s8osbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s97sbz": {
+   "id": "s97sbz",
+   "type": "shape",
+   "name": "Brow R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path90sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v91sbz",
+       "type": "mirrored",
+       "x": 372,
+       "y": 148,
+       "rotation": 0.2,
+       "distance": 9
+      },
+      {
+       "id": "v92sbz",
+       "type": "mirrored",
+       "x": 394,
+       "y": 138,
+       "rotation": 5.7,
+       "distance": 9
+      },
+      {
+       "id": "v93sbz",
+       "type": "mirrored",
+       "x": 426,
+       "y": 150,
+       "rotation": 0.25,
+       "distance": 9
+      },
+      {
+       "id": "v94sbz",
+       "type": "mirrored",
+       "x": 424,
+       "y": 158,
+       "rotation": 3.3,
+       "distance": 6
+      },
+      {
+       "id": "v95sbz",
+       "type": "mirrored",
+       "x": 394,
+       "y": 147,
+       "rotation": 3.9,
+       "distance": 6
+      },
+      {
+       "id": "v96sbz",
+       "type": "mirrored",
+       "x": 375,
+       "y": 156,
+       "rotation": 3.9,
+       "distance": 5
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f8zsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s8ysbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s9hsbz": {
+   "id": "s9hsbz",
+   "type": "shape",
+   "name": "Nose shade",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path9asbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v9bsbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 176,
+       "rotation": 2.4,
+       "distance": 10
+      },
+      {
+       "id": "v9csbz",
+       "type": "mirrored",
+       "x": 374,
+       "y": 198,
+       "rotation": 1.2,
+       "distance": 10
+      },
+      {
+       "id": "v9dsbz",
+       "type": "mirrored",
+       "x": 382,
+       "y": 212,
+       "rotation": 0.6,
+       "distance": 8
+      },
+      {
+       "id": "v9esbz",
+       "type": "mirrored",
+       "x": 366,
+       "y": 222,
+       "rotation": 2.2,
+       "distance": 8
+      },
+      {
+       "id": "v9fsbz",
+       "type": "mirrored",
+       "x": 352,
+       "y": 214,
+       "rotation": 2.7,
+       "distance": 8
+      },
+      {
+       "id": "v9gsbz",
+       "type": "mirrored",
+       "x": 358,
+       "y": 200,
+       "rotation": 2.9,
+       "distance": 8
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f99sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s98sbz",
+      "type": "solid",
+      "color": "#D4814A"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s9nsbz": {
+   "id": "s9nsbz",
+   "type": "shape",
+   "name": "Nostril L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 355,
+   "y": 216,
+   "rotation": -0.20943951023931953,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p9ksbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 8,
+     "height": 4.6,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f9jsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s9isbz",
+      "type": "solid",
+      "color": "#8A4428"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "s9tsbz": {
+   "id": "s9tsbz",
+   "type": "shape",
+   "name": "Nostril R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 373,
+   "y": 217,
+   "rotation": 0.17453292519943295,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "p9qsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 8,
+     "height": 4.6,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "f9psbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s9osbz",
+      "type": "solid",
+      "color": "#8A4428"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sacsbz": {
+   "id": "sacsbz",
+   "type": "shape",
+   "name": "Beard",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "path9ysbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "v9zsbz",
+       "type": "mirrored",
+       "x": 290,
+       "y": 200,
+       "rotation": 1.6,
+       "distance": 16
+      },
+      {
+       "id": "va0sbz",
+       "type": "mirrored",
+       "x": 282,
+       "y": 244,
+       "rotation": 2.3,
+       "distance": 18
+      },
+      {
+       "id": "va1sbz",
+       "type": "mirrored",
+       "x": 302,
+       "y": 276,
+       "rotation": 0.6,
+       "distance": 22
+      },
+      {
+       "id": "va2sbz",
+       "type": "mirrored",
+       "x": 344,
+       "y": 308,
+       "rotation": 1.45,
+       "distance": 26
+      },
+      {
+       "id": "va3sbz",
+       "type": "mirrored",
+       "x": 390,
+       "y": 292,
+       "rotation": 0.6,
+       "distance": 22
+      },
+      {
+       "id": "va4sbz",
+       "type": "mirrored",
+       "x": 418,
+       "y": 252,
+       "rotation": 0.35,
+       "distance": 20
+      },
+      {
+       "id": "va5sbz",
+       "type": "mirrored",
+       "x": 436,
+       "y": 200,
+       "rotation": 5.15,
+       "distance": 18
+      },
+      {
+       "id": "va6sbz",
+       "type": "mirrored",
+       "x": 434,
+       "y": 180,
+       "rotation": 4.9,
+       "distance": 10
+      },
+      {
+       "id": "va7sbz",
+       "type": "mirrored",
+       "x": 414,
+       "y": 222,
+       "rotation": 3.7,
+       "distance": 16
+      },
+      {
+       "id": "va8sbz",
+       "type": "mirrored",
+       "x": 392,
+       "y": 248,
+       "rotation": 2.6,
+       "distance": 14
+      },
+      {
+       "id": "va9sbz",
+       "type": "mirrored",
+       "x": 364,
+       "y": 244,
+       "rotation": 4.71,
+       "distance": 14
+      },
+      {
+       "id": "vaasbz",
+       "type": "mirrored",
+       "x": 336,
+       "y": 248,
+       "rotation": 3.5,
+       "distance": 14
+      },
+      {
+       "id": "vabsbz",
+       "type": "mirrored",
+       "x": 308,
+       "y": 224,
+       "rotation": 2.7,
+       "distance": 16
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "f9vsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "s9usbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "st9xsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "s9wsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "saosbz": {
+   "id": "saosbz",
+   "type": "shape",
+   "name": "Moustache",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathafsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vagsbz",
+       "type": "mirrored",
+       "x": 322,
+       "y": 250,
+       "rotation": 0.5,
+       "distance": 12
+      },
+      {
+       "id": "vahsbz",
+       "type": "mirrored",
+       "x": 342,
+       "y": 238,
+       "rotation": 5.6,
+       "distance": 10
+      },
+      {
+       "id": "vaisbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 240,
+       "rotation": 0,
+       "distance": 8
+      },
+      {
+       "id": "vajsbz",
+       "type": "mirrored",
+       "x": 384,
+       "y": 237,
+       "rotation": 0.15,
+       "distance": 10
+      },
+      {
+       "id": "vaksbz",
+       "type": "mirrored",
+       "x": 404,
+       "y": 250,
+       "rotation": 0.5,
+       "distance": 8
+      },
+      {
+       "id": "valsbz",
+       "type": "mirrored",
+       "x": 388,
+       "y": 252,
+       "rotation": 3.3,
+       "distance": 8
+      },
+      {
+       "id": "vamsbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 248,
+       "rotation": 3.14,
+       "distance": 8
+      },
+      {
+       "id": "vansbz",
+       "type": "mirrored",
+       "x": 338,
+       "y": 252,
+       "rotation": 3.3,
+       "distance": 8
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "faesbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sadsbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sawsbz": {
+   "id": "sawsbz",
+   "type": "shape",
+   "name": "Lip upper",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "patharsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vassbz",
+       "type": "mirrored",
+       "x": 342,
+       "y": 256,
+       "rotation": 0.2,
+       "distance": 6
+      },
+      {
+       "id": "vatsbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 252,
+       "rotation": 5.7,
+       "distance": 6
+      },
+      {
+       "id": "vausbz",
+       "type": "mirrored",
+       "x": 384,
+       "y": 256,
+       "rotation": 0.1,
+       "distance": 6
+      },
+      {
+       "id": "vavsbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 259,
+       "rotation": 3.14,
+       "distance": 6
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "faqsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sapsbz",
+      "type": "solid",
+      "color": "#9C3F3C"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sb5sbz": {
+   "id": "sb5sbz",
+   "type": "shape",
+   "name": "Lip lower",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathazsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vb0sbz",
+       "type": "mirrored",
+       "x": 344,
+       "y": 259,
+       "rotation": 0.2,
+       "distance": 8
+      },
+      {
+       "id": "vb1sbz",
+       "type": "mirrored",
+       "x": 362,
+       "y": 260,
+       "rotation": 3.14,
+       "distance": 6
+      },
+      {
+       "id": "vb2sbz",
+       "type": "mirrored",
+       "x": 382,
+       "y": 259,
+       "rotation": -0.1,
+       "distance": 8
+      },
+      {
+       "id": "vb3sbz",
+       "type": "mirrored",
+       "x": 364,
+       "y": 270,
+       "rotation": 1.6,
+       "distance": 8
+      },
+      {
+       "id": "vb4sbz",
+       "type": "mirrored",
+       "x": 352,
+       "y": 269,
+       "rotation": 1.8,
+       "distance": 7
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "faysbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "saxsbz",
+      "type": "solid",
+      "color": "#C4574F"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sbpsbz": {
+   "id": "sbpsbz",
+   "type": "shape",
+   "name": "Fringe",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathbasbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vbbsbz",
+       "type": "mirrored",
+       "x": 256,
+       "y": 196,
+       "rotation": 4.3,
+       "distance": 26
+      },
+      {
+       "id": "vbcsbz",
+       "type": "mirrored",
+       "x": 264,
+       "y": 122,
+       "rotation": 4.9,
+       "distance": 30
+      },
+      {
+       "id": "vbdsbz",
+       "type": "mirrored",
+       "x": 312,
+       "y": 74,
+       "rotation": 5.4,
+       "distance": 30
+      },
+      {
+       "id": "vbesbz",
+       "type": "mirrored",
+       "x": 372,
+       "y": 56,
+       "rotation": 5.9,
+       "distance": 28
+      },
+      {
+       "id": "vbfsbz",
+       "type": "mirrored",
+       "x": 432,
+       "y": 72,
+       "rotation": 0.45,
+       "distance": 28
+      },
+      {
+       "id": "vbgsbz",
+       "type": "mirrored",
+       "x": 466,
+       "y": 128,
+       "rotation": 1.1,
+       "distance": 26
+      },
+      {
+       "id": "vbhsbz",
+       "type": "mirrored",
+       "x": 462,
+       "y": 186,
+       "rotation": 1.75,
+       "distance": 20
+      },
+      {
+       "id": "vbisbz",
+       "type": "mirrored",
+       "x": 440,
+       "y": 160,
+       "rotation": 4.4,
+       "distance": 18
+      },
+      {
+       "id": "vbjsbz",
+       "type": "mirrored",
+       "x": 424,
+       "y": 122,
+       "rotation": 4,
+       "distance": 18
+      },
+      {
+       "id": "vbksbz",
+       "type": "mirrored",
+       "x": 392,
+       "y": 98,
+       "rotation": 3.5,
+       "distance": 20
+      },
+      {
+       "id": "vblsbz",
+       "type": "mirrored",
+       "x": 350,
+       "y": 92,
+       "rotation": 3.1,
+       "distance": 20
+      },
+      {
+       "id": "vbmsbz",
+       "type": "mirrored",
+       "x": 310,
+       "y": 108,
+       "rotation": 2.75,
+       "distance": 18
+      },
+      {
+       "id": "vbnsbz",
+       "type": "mirrored",
+       "x": 290,
+       "y": 142,
+       "rotation": 2.2,
+       "distance": 18
+      },
+      {
+       "id": "vbosbz",
+       "type": "mirrored",
+       "x": 282,
+       "y": 190,
+       "rotation": 2.1,
+       "distance": 16
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fb7sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sb6sbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "stb9sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sb8sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sc2sbz": {
+   "id": "sc2sbz",
+   "type": "shape",
+   "name": "Lock L",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathbusbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vbvsbz",
+       "type": "mirrored",
+       "x": 240,
+       "y": 130,
+       "rotation": 4.5,
+       "distance": 18
+      },
+      {
+       "id": "vbwsbz",
+       "type": "mirrored",
+       "x": 234,
+       "y": 196,
+       "rotation": 3.9,
+       "distance": 20
+      },
+      {
+       "id": "vbxsbz",
+       "type": "mirrored",
+       "x": 246,
+       "y": 252,
+       "rotation": 2.2,
+       "distance": 18
+      },
+      {
+       "id": "vbysbz",
+       "type": "mirrored",
+       "x": 268,
+       "y": 292,
+       "rotation": 1.5,
+       "distance": 14
+      },
+      {
+       "id": "vbzsbz",
+       "type": "mirrored",
+       "x": 272,
+       "y": 262,
+       "rotation": 4.4,
+       "distance": 14
+      },
+      {
+       "id": "vc0sbz",
+       "type": "mirrored",
+       "x": 258,
+       "y": 212,
+       "rotation": 4.4,
+       "distance": 16
+      },
+      {
+       "id": "vc1sbz",
+       "type": "mirrored",
+       "x": 264,
+       "y": 150,
+       "rotation": 4.7,
+       "distance": 14
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fbrsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sbqsbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "stbtsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sbssbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "scgsbz": {
+   "id": "scgsbz",
+   "type": "shape",
+   "name": "Lock R",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathc7sbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vc8sbz",
+       "type": "mirrored",
+       "x": 470,
+       "y": 112,
+       "rotation": 0.5,
+       "distance": 18
+      },
+      {
+       "id": "vc9sbz",
+       "type": "mirrored",
+       "x": 504,
+       "y": 168,
+       "rotation": 1,
+       "distance": 22
+      },
+      {
+       "id": "vcasbz",
+       "type": "mirrored",
+       "x": 506,
+       "y": 234,
+       "rotation": 1.7,
+       "distance": 20
+      },
+      {
+       "id": "vcbsbz",
+       "type": "mirrored",
+       "x": 484,
+       "y": 292,
+       "rotation": 2.3,
+       "distance": 16
+      },
+      {
+       "id": "vccsbz",
+       "type": "mirrored",
+       "x": 468,
+       "y": 306,
+       "rotation": 2.6,
+       "distance": 10
+      },
+      {
+       "id": "vcdsbz",
+       "type": "mirrored",
+       "x": 470,
+       "y": 262,
+       "rotation": 4.6,
+       "distance": 14
+      },
+      {
+       "id": "vcesbz",
+       "type": "mirrored",
+       "x": 480,
+       "y": 206,
+       "rotation": 4.7,
+       "distance": 16
+      },
+      {
+       "id": "vcfsbz",
+       "type": "mirrored",
+       "x": 474,
+       "y": 150,
+       "rotation": 4.75,
+       "distance": 14
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fc4sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sc3sbz",
+      "type": "solid",
+      "color": "#2C1B26"
+     },
+     "feather": null
+    },
+    {
+     "id": "stc6sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sc5sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sctsbz": {
+   "id": "sctsbz",
+   "type": "shape",
+   "name": "Curl",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathclsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vcmsbz",
+       "type": "mirrored",
+       "x": 330,
+       "y": 96,
+       "rotation": 0.9,
+       "distance": 14
+      },
+      {
+       "id": "vcnsbz",
+       "type": "mirrored",
+       "x": 366,
+       "y": 88,
+       "rotation": 0.15,
+       "distance": 16
+      },
+      {
+       "id": "vcosbz",
+       "type": "mirrored",
+       "x": 400,
+       "y": 104,
+       "rotation": 0.9,
+       "distance": 14
+      },
+      {
+       "id": "vcpsbz",
+       "type": "mirrored",
+       "x": 404,
+       "y": 130,
+       "rotation": 1.7,
+       "distance": 10
+      },
+      {
+       "id": "vcqsbz",
+       "type": "mirrored",
+       "x": 386,
+       "y": 114,
+       "rotation": 3.6,
+       "distance": 10
+      },
+      {
+       "id": "vcrsbz",
+       "type": "mirrored",
+       "x": 358,
+       "y": 104,
+       "rotation": 3.6,
+       "distance": 10
+      },
+      {
+       "id": "vcssbz",
+       "type": "mirrored",
+       "x": 336,
+       "y": 112,
+       "rotation": 3,
+       "distance": 8
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fcisbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "schsbz",
+      "type": "solid",
+      "color": "#211420"
+     },
+     "feather": null
+    },
+    {
+     "id": "stcksbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "scjsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sd3sbz": {
+   "id": "sd3sbz",
+   "type": "shape",
+   "name": "Headband",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathcysbz",
+     "type": "points",
+     "name": "Path",
+     "closed": false,
+     "vertices": [
+      {
+       "id": "vczsbz",
+       "type": "mirrored",
+       "x": 268,
+       "y": 330,
+       "rotation": 5,
+       "distance": 26
+      },
+      {
+       "id": "vd0sbz",
+       "type": "mirrored",
+       "x": 318,
+       "y": 372,
+       "rotation": 4.5,
+       "distance": 30
+      },
+      {
+       "id": "vd1sbz",
+       "type": "mirrored",
+       "x": 384,
+       "y": 386,
+       "rotation": 0.2,
+       "distance": 30
+      },
+      {
+       "id": "vd2sbz",
+       "type": "mirrored",
+       "x": 436,
+       "y": 352,
+       "rotation": 0.9,
+       "distance": 24
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "stcvsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 13,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "scusbz",
+      "type": "solid",
+      "color": "#F7F4FB"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    },
+    {
+     "id": "stcxsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "scwsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sdbsbz": {
+   "id": "sdbsbz",
+   "type": "shape",
+   "name": "Cup L cushion",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 286,
+   "y": 326,
+   "rotation": 0.2792526803190927,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pd8sbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 46,
+     "height": 74,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fd5sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sd4sbz",
+      "type": "solid",
+      "color": "#8E88B4"
+     },
+     "feather": null
+    },
+    {
+     "id": "std7sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sd6sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sdjsbz": {
+   "id": "sdjsbz",
+   "type": "shape",
+   "name": "Cup L body",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 258,
+   "y": 324,
+   "rotation": 0.2792526803190927,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pdgsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 72,
+     "height": 92,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fddsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sdcsbz",
+      "type": "solid",
+      "color": "#F7F4FB"
+     },
+     "feather": null
+    },
+    {
+     "id": "stdfsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sdesbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sdrsbz": {
+   "id": "sdrsbz",
+   "type": "shape",
+   "name": "Cup L shade",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pathdmsbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vdnsbz",
+       "type": "mirrored",
+       "x": 262,
+       "y": 352,
+       "rotation": 3.3,
+       "distance": 14
+      },
+      {
+       "id": "vdosbz",
+       "type": "mirrored",
+       "x": 282,
+       "y": 364,
+       "rotation": 0.5,
+       "distance": 12
+      },
+      {
+       "id": "vdpsbz",
+       "type": "mirrored",
+       "x": 288,
+       "y": 334,
+       "rotation": 4.4,
+       "distance": 12
+      },
+      {
+       "id": "vdqsbz",
+       "type": "mirrored",
+       "x": 272,
+       "y": 318,
+       "rotation": 4.3,
+       "distance": 10
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fdlsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sdksbz",
+      "type": "solid",
+      "color": "#C7C2E2"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sdzsbz": {
+   "id": "sdzsbz",
+   "type": "shape",
+   "name": "Cup L roundel",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 264,
+   "y": 326,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pdwsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 40,
+     "height": 40,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fdtsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sdssbz",
+      "type": "solid",
+      "color": "#FF6D38"
+     },
+     "feather": null
+    },
+    {
+     "id": "stdvsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sdusbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "se7sbz": {
+   "id": "se7sbz",
+   "type": "shape",
+   "name": "Cup R cushion",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 392,
+   "y": 386,
+   "rotation": -0.3141592653589793,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pe4sbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 50,
+     "height": 78,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fe1sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "se0sbz",
+      "type": "solid",
+      "color": "#8E88B4"
+     },
+     "feather": null
+    },
+    {
+     "id": "ste3sbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "se2sbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sefsbz": {
+   "id": "sefsbz",
+   "type": "shape",
+   "name": "Cup R body",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 418,
+   "y": 382,
+   "rotation": -0.3141592653589793,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pecsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 76,
+     "height": 94,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fe9sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "se8sbz",
+      "type": "solid",
+      "color": "#F7F4FB"
+     },
+     "feather": null
+    },
+    {
+     "id": "stebsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4.5,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "seasbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sensbz": {
+   "id": "sensbz",
+   "type": "shape",
+   "name": "Cup R shade",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "patheisbz",
+     "type": "points",
+     "name": "Path",
+     "closed": true,
+     "vertices": [
+      {
+       "id": "vejsbz",
+       "type": "mirrored",
+       "x": 442,
+       "y": 418,
+       "rotation": 3,
+       "distance": 14
+      },
+      {
+       "id": "veksbz",
+       "type": "mirrored",
+       "x": 424,
+       "y": 426,
+       "rotation": 0.6,
+       "distance": 12
+      },
+      {
+       "id": "velsbz",
+       "type": "mirrored",
+       "x": 416,
+       "y": 396,
+       "rotation": 4.3,
+       "distance": 12
+      },
+      {
+       "id": "vemsbz",
+       "type": "mirrored",
+       "x": 434,
+       "y": 380,
+       "rotation": 4.4,
+       "distance": 10
+      }
+     ]
+    }
+   ],
+   "paints": [
+    {
+     "id": "fehsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "segsbz",
+      "type": "solid",
+      "color": "#C7C2E2"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "setsbz": {
+   "id": "setsbz",
+   "type": "shape",
+   "name": "Badge",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 78,
+   "y": 78,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "peqsbz",
+     "type": "rect",
+     "name": "Path",
+     "width": 80,
+     "height": 80,
+     "originX": 0.5,
+     "originY": 0.5,
+     "cornerRadiusTL": 17,
+     "cornerRadiusTR": 17,
+     "cornerRadiusBL": 17,
+     "cornerRadiusBR": 17,
+     "linkCornerRadius": true
+    }
+   ],
+   "paints": [
+    {
+     "id": "fepsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "seosbz",
+      "type": "solid",
+      "color": "#FF6D38"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sf1sbz": {
+   "id": "sf1sbz",
+   "type": "shape",
+   "name": "Star",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 524,
+   "y": 74,
+   "rotation": -0.20943951023931953,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "peysbz",
+     "type": "star",
+     "name": "Path",
+     "width": 56,
+     "height": 56,
+     "originX": 0.5,
+     "originY": 0.5,
+     "points": 5,
+     "cornerRadius": 2,
+     "innerRadius": 0.48
+    }
+   ],
+   "paints": [
+    {
+     "id": "fevsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "seusbz",
+      "type": "solid",
+      "color": "#C7FF69"
+     },
+     "feather": null
+    },
+    {
+     "id": "stexsbz",
+     "kind": "stroke",
+     "name": "Stroke",
+     "visible": true,
+     "blendMode": "inherit",
+     "thickness": 4,
+     "cap": "round",
+     "join": "round",
+     "position": "center",
+     "source": {
+      "id": "sewsbz",
+      "type": "solid",
+      "color": "#1D1218"
+     },
+     "dash": null,
+     "trim": null,
+     "feather": null
+    }
+   ]
+  },
+  "sf7sbz": {
+   "id": "sf7sbz",
+   "type": "shape",
+   "name": "Dot yellow",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 50,
+   "y": 548,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pf4sbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 22,
+     "height": 22,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "ff3sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sf2sbz",
+      "type": "solid",
+      "color": "#FFC412"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sfdsbz": {
+   "id": "sfdsbz",
+   "type": "shape",
+   "name": "Dot orange",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 84,
+   "y": 566,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pfasbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 16,
+     "height": 16,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "ff9sbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sf8sbz",
+      "type": "solid",
+      "color": "#FF6D38"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "sfjsbz": {
+   "id": "sfjsbz",
+   "type": "shape",
+   "name": "Dot lime",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 110,
+   "y": 548,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "paths": [
+    {
+     "id": "pfgsbz",
+     "type": "ellipse",
+     "name": "Path",
+     "width": 12,
+     "height": 12,
+     "originX": 0.5,
+     "originY": 0.5
+    }
+   ],
+   "paints": [
+    {
+     "id": "fffsbz",
+     "kind": "fill",
+     "name": "Fill",
+     "visible": true,
+     "blendMode": "inherit",
+     "fillRule": "nonZero",
+     "source": {
+      "id": "sfesbz",
+      "type": "solid",
+      "color": "#C7FF69"
+     },
+     "feather": null
+    }
+   ]
+  },
+  "txfksbz": {
+   "id": "txfksbz",
+   "type": "text",
+   "name": "DD",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 78,
+   "y": 80,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "DD",
+   "fontSize": 38,
+   "fontWeight": 900,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#141414",
+   "align": "center"
+  },
+  "txflsbz": {
+   "id": "txflsbz",
+   "type": "text",
+   "name": "Name 1",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 136,
+   "y": 64,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "DIPANJAN",
+   "fontSize": 35,
+   "fontWeight": 900,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#141414",
+   "align": "left"
+  },
+  "txfmsbz": {
+   "id": "txfmsbz",
+   "type": "text",
+   "name": "Name 2",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 136,
+   "y": 102,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "DATTA",
+   "fontSize": 35,
+   "fontWeight": 900,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#141414",
+   "align": "left"
+  },
+  "txfnsbz": {
+   "id": "txfnsbz",
+   "type": "text",
+   "name": "Role 1",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 40,
+   "y": 150,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "Developer",
+   "fontSize": 19,
+   "fontWeight": 500,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#1C1418",
+   "align": "left"
+  },
+  "txfosbz": {
+   "id": "txfosbz",
+   "type": "text",
+   "name": "Role 2",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 40,
+   "y": 173,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "Builder",
+   "fontSize": 19,
+   "fontWeight": 500,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#1C1418",
+   "align": "left"
+  },
+  "txfpsbz": {
+   "id": "txfpsbz",
+   "type": "text",
+   "name": "Role 3",
+   "parent": null,
+   "visible": true,
+   "locked": false,
+   "blendMode": "srcOver",
+   "x": 40,
+   "y": 196,
+   "rotation": 0,
+   "scaleX": 1,
+   "scaleY": 1,
+   "opacity": 1,
+   "w": 240,
+   "h": 48,
+   "text": "Freelancer",
+   "fontSize": 19,
+   "fontWeight": 500,
+   "fontFamily": "Inter, \"Segoe UI\", sans-serif",
+   "color": "#1C1418",
+   "align": "left"
+  }
+ },
+ "assets": {},
+ "animations": [],
+ "stateMachines": [],
+ "viewModels": [],
+ "converters": [],
+ "joysticks": [],
+ "events": []
+}

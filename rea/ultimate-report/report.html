@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimate REA product report</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: #f6f7f9; color: #16181d; }
+main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+.meta { color: #555c6b; margin: 0 0 16px; }
+section { background: #fff; border: 1px solid #d9dde5; border-radius: 8px; padding: 12px 16px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e4e7ee; vertical-align: top; }
+th { font-weight: 600; color: #333a48; }
+tr:last-child td { border-bottom: 0; }
+.ok { color: #0a6b2d; font-weight: 600; }
+.bad { color: #a51b1b; font-weight: 600; }
+.warn { color: #8a5a00; font-weight: 600; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0; }
+dt { color: #555c6b; }
+dd { margin: 0; }
+ul { margin: 0; padding-left: 20px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14161a; color: #e7e9ee; }
+  section { background: #1c1f25; border-color: #2e333d; }
+  .meta, dt { color: #a3aab8; }
+  th, td { border-color: #2e333d; }
+  th { color: #c8cedb; }
+  .ok { color: #6fd08c; }
+  .bad { color: #ff8a8a; }
+  .warn { color: #e6b95c; }
+}
+@media (max-width: 560px) {
+  main { padding: 16px 10px 32px; }
+  h1 { font-size: 1.35rem; }
+  th, td { padding: 5px 6px; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Ultimate REA product report</h1>
+<p class="meta">version 0.1.0 · generated 2026-12-24T10:46:42.134Z · offline yes · readiness ready</p>
+<h2>Readiness checks</h2>
+<section><table><thead><tr><th>Check</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr data-check="product_meta"><td>product_meta</td><td class="ok">ok</td><td>package rea-agents@7.1.0 against runtime 0.1.0</td></tr><tr data-check="unified_entry"><td>unified_entry</td><td class="ok">ok</td><td>scripts/rea.mjs front door is present</td></tr><tr data-check="templates"><td>templates</td><td class="ok">ok</td><td>5 prompt templates, rules 1537 chars, skill 1742 chars</td></tr><tr data-check="tool_counts"><td>tool_counts</td><td class="ok">ok</td><td>base default 17, extended 7, unified default 18, unified total 25</td></tr><tr data-check="doctor_required"><td>doctor_required</td><td class="ok">ok</td><td>all required doctor checks are satisfied</td></tr><tr data-check="offline"><td>offline</td><td class="ok">ok</td><td>local-only workflows; no network access is required</td></tr></tbody></table></section>
+<h2>Doctor checks</h2>
+<section><table><thead><tr><th>Check</th><th>Status</th><th>Required</th><th>Detail</th></tr></thead><tbody><tr><td>node</td><td class="ok">ok</td><td>yes</td><td>v26.15.1 on win32/x64</td></tr><tr><td>sqlite</td><td class="ok">ok</td><td>yes</td><td>node:sqlite 3.54.1</td></tr><tr><td>cwd_writable</td><td class="ok">ok</td><td>yes</td><td>D:\Rive clone: write probe succeeded</td></tr><tr><td>store</td><td class="ok">ok</td><td>yes</td><td>schema 2, integrity ok, 14 evidence, 1 claims</td></tr><tr><td>store_dir_writable</td><td class="ok">ok</td><td>yes</td><td>D:\Rive clone\.ultimate-rea: write probe succeeded</td></tr><tr><td>isolation</td><td class="warn">warning</td><td>no</td><td>Reduced isolation: no usable OS sandbox backend was detected on this host. Policy path checks, resource limits and the Node-scope network monitor remain active, but they are not an operating-system security boundary.</td></tr><tr><td>python</td><td class="ok">ok</td><td>no</td><td>Python 3.14.11 (C:\Python314\python.exe)</td></tr><tr><td>provider:z3</td><td class="warn">missing</td><td>no</td><td>z3 Python package not importable</td></tr><tr><td>provider:capstone</td><td class="warn">missing</td><td>no</td><td>capstone Python package not importable</td></tr><tr><td>provider:unicorn</td><td class="warn">missing</td><td>no</td><td>unicorn Python package not importable</td></tr><tr><td>provider:frida</td><td class="warn">missing</td><td>no</td><td>frida Python package not importable (optional observers)</td></tr><tr><td>provider:ghidra</td><td class="ok">ok</td><td>no</td><td>Ghidra 12.2 at C:\tools\ghidra\ghidra_12.2_PUBLIC</td></tr><tr><td>unified_entry</td><td class="ok">ok</td><td>yes</td><td>rea entry dispatches Ultimate commands and stock bridge (32 allowlisted stock commands, stock compiled runtime present)</td></tr></tbody></table></section>
+<h2>Tools</h2>
+<section><dl><dt>base default</dt><dd>17</dd><dt>extended</dt><dd>7</dd><dt>base total</dt><dd>24</dd><dt>unified default</dt><dd>18</dd><dt>unified total</dt><dd>25</dd></dl></section>
+<h2>Templates</h2>
+<section><dl><dt>rules</dt><dd>1537 chars</dd><dt>skill</dt><dd>1742 chars</dd><dt>prompts</dt><dd>investigate, hypothesize, experiment, verify, record</dd></dl></section>
+<h2>Store</h2>
+<section><dl><dt>status</dt><dd>healthy</dd><dt>schema version</dt><dd>2</dd><dt>integrity</dt><dd>ok</dd><dt>evidence</dt><dd>14</dd><dt>claims</dt><dd>1</dd></dl></section>
+<h2>Missions</h2>
+<section><p>No mission reports found.</p></section>
+<h2>Corpus</h2>
+<section><p>No private corpus found.</p></section>
+<h2>Limitations</h2>
+<section><ul><li>Reports are generated locally from on-disk state; no network requests are made.</li><li>Private corpus entries are evaluation material and are not published by this report.</li><li>Host capabilities depend on installed optional providers such as Python packages, Ghidra and a sandbox backend.</li><li>A live website recapture for G-FINAL still requires network access and a fresh capture.</li></ul></section>
+</main>
+</body>
+</html>

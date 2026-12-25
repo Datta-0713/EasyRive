@@ -1,0 +1,12 @@
+{
+  "browser": { "mode": "launch", "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "headless": true },
+  "start_url": { "url": "http://127.0.0.1:4180/editor?project=/demo/dipanjan-reel.json" },
+  "environment": { "viewport": { "width": 1600, "height": 960, "device_scale_factor": 1 }, "locale": "en-US", "timezone": "UTC", "color_scheme": "dark", "reduced_motion": "no-preference", "service_workers": "block" },
+  "actions": [
+    { "step_id": "loaded", "action": "wait_for_timeout", "duration_ms": 2600 },
+    { "step_id": "assets_tab", "action": "click", "locator": { "kind": "role", "role": "tab", "name": "Assets panel" } },
+    { "step_id": "assets_open", "action": "wait_for_timeout", "duration_ms": 500 }
+  ],
+  "capture": { "after_each_step": ["screenshot"], "at_end": ["dom", "accessibility", "url"], "events": ["console", "page-errors"] },
+  "command_timeout_ms": 90000
+}

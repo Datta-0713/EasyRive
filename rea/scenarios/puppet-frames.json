@@ -1,0 +1,9 @@
+{
+  "browser": { "mode": "launch", "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "headless": true },
+  "start_url": { "url": "http://127.0.0.1:4182/index.html?project=puppet.json&frames=anim-idle:0.0,anim-idle:0.5,anim-wave:0.1,anim-wave:0.2,anim-wave:0.26,anim-wave:0.36,anim-wave:0.62,anim-wave:0.9,anim-jump:0.16,anim-jump:0.34,anim-jump:0.46,anim-jump:0.7,anim-jump:0.86,anim-walk:0.0,anim-walk:0.125,anim-walk:0.25,anim-walk:0.375,anim-walk:0.625,anim-walk:0.875" },
+  "environment": { "viewport": { "width": 1960, "height": 2500, "device_scale_factor": 1 }, "locale": "en-US", "timezone": "UTC", "color_scheme": "dark", "reduced_motion": "no-preference", "service_workers": "block" },
+  "actions": [ { "step_id": "frames", "action": "wait_for_timeout", "duration_ms": 3500 } ],
+  "capture": { "after_each_step": [], "at_end": ["screenshot"], "events": ["console", "page-errors"] },
+  "command_timeout_ms": 90000
+}
+

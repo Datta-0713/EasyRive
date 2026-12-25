@@ -1,0 +1,373 @@
+{
+  "generated_at": "2026-12-24T10:42:25.415Z",
+  "capture": "rea/captures/clone-landing-network.run.json",
+  "origin": "http://127.0.0.1:4180",
+  "start_url": "http://127.0.0.1:4180/",
+  "title": "Rive — Build games, apps, and interactive UI",
+  "completeness": {
+    "transactions": 9,
+    "same_origin_transactions": 6,
+    "mirrorable": 5,
+    "missing_bodies": 1,
+    "third_party": 3,
+    "excluded_ephemeral": 0,
+    "complete": false
+  },
+  "counts": {
+    "resources_same_origin": 6,
+    "third_party": 3,
+    "mirrorable": 5,
+    "missing_bodies": 1,
+    "excluded_ephemeral": 0,
+    "console_entries": 0,
+    "page_errors": 0,
+    "files_for_analyzers": [
+      "index.html",
+      "assets/index-DcZWaq98.js",
+      "assets/index-BaPLLUh4.css",
+      "assets/demo-mascot.svg",
+      "favicon.svg"
+    ],
+    "skipped_binary": 0,
+    "decoded_chars": 380559
+  },
+  "third_party_origins": [
+    [
+      "https://fonts.gstatic.com",
+      2
+    ],
+    [
+      "https://fonts.googleapis.com",
+      1
+    ]
+  ],
+  "console": [],
+  "analyzers": {
+    "assets": {
+      "ms": 11,
+      "found_total": 2,
+      "expected_total": 0,
+      "assets": [
+        {
+          "path": "/assets/index-DcZWaq98.js",
+          "kind": "script",
+          "component": "document",
+          "source": "html:script"
+        },
+        {
+          "path": "/assets/index-BaPLLUh4.css",
+          "kind": "stylesheet",
+          "component": "document",
+          "source": "html:link"
+        }
+      ]
+    },
+    "animations": {
+      "ms": 14,
+      "keys": [
+        "site",
+        "tier",
+        "animations",
+        "score"
+      ],
+      "count": 25,
+      "animations": [
+        {
+          "selector": ".keyboard span.hot",
+          "source": "css",
+          "name": "keyTap",
+          "keyframes": [
+            "0%,30%,to { transform:translateY(0) }",
+            "12% { transform:translateY(4px);box-shadow:0 1px #8f1200 }"
+          ],
+          "duration_ms": 1600,
+          "delay_ms": 0,
+          "easing": "ease",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".gummies span",
+          "source": "css",
+          "name": "gummy",
+          "keyframes": [
+            "0%,to { translate:0 0 }",
+            "50% { translate:0 -9px }"
+          ],
+          "duration_ms": 3400,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".bike .wheel",
+          "source": "css",
+          "name": "spin",
+          "keyframes": [
+            "to { transform:rotate(360deg) }"
+          ],
+          "duration_ms": 2600,
+          "delay_ms": 0,
+          "easing": "linear",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".bike .rider",
+          "source": "css",
+          "name": "riderBob",
+          "keyframes": [
+            "0%,to { translate:0 0 }",
+            "50% { translate:-6px -7px }"
+          ],
+          "duration_ms": 1300,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".caret",
+          "source": "css",
+          "name": "blink",
+          "keyframes": [
+            "50% { opacity:.25 }"
+          ],
+          "duration_ms": 1000,
+          "delay_ms": 0,
+          "easing": "step-end",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".city-sign",
+          "source": "css",
+          "name": "signGlow",
+          "keyframes": [
+            "50% { box-shadow:0 0 40px #ff963cf2;filter:brightness(1.16) }"
+          ],
+          "duration_ms": 2400,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".ship-ring",
+          "source": "css",
+          "name": "shipPulse",
+          "keyframes": [
+            "50% { transform:scale(1.05);box-shadow:0 0 85px #ff2e9380 }"
+          ],
+          "duration_ms": 2600,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".demo-mascot img",
+          "source": "css",
+          "name": "mascotFloat",
+          "keyframes": [
+            "0%,to { transform:translateY(0) rotate(-2deg) }",
+            "50% { transform:translateY(-16px) rotate(2.5deg) }"
+          ],
+          "duration_ms": 3600,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".demo-mascot .sp",
+          "source": "css",
+          "name": "sparkle",
+          "keyframes": [
+            "0%,to { transform:translateY(0) scale(.82) rotate(0);opacity:.55 }",
+            "50% { transform:translateY(-13px) scale(1.18) rotate(24deg);opacity:1 }"
+          ],
+          "duration_ms": 2400,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-rig .b3",
+          "source": "css",
+          "name": "boneSway",
+          "keyframes": [
+            "0%,to { transform:rotate(48deg) }",
+            "50% { transform:rotate(76deg) }"
+          ],
+          "duration_ms": 2600,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-state .n2:after",
+          "source": "css",
+          "name": "signal",
+          "keyframes": [
+            "50% { opacity:.2;height:14px;bottom:-19px }"
+          ],
+          "duration_ms": 1400,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-data .dash i",
+          "source": "css",
+          "name": "bar",
+          "keyframes": [
+            "50% { transform:scaleY(.72);transform-origin:bottom }"
+          ],
+          "duration_ms": 2200,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-graph .c2",
+          "source": "css",
+          "name": "graphWave",
+          "keyframes": [
+            "50% { transform:translateY(-8px) scaleX(1.05) }"
+          ],
+          "duration_ms": 2600,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-timeline .head",
+          "source": "css",
+          "name": "playhead",
+          "keyframes": [
+            "0%,to { left:16% }",
+            "50% { left:84% }"
+          ],
+          "duration_ms": 3200,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-layout .lay",
+          "source": "css",
+          "name": "layPulse",
+          "keyframes": [
+            "50% { transform:scale(.95);opacity:.7 }"
+          ],
+          "duration_ms": 2800,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-text .word span",
+          "source": "css",
+          "name": "letterHop",
+          "keyframes": [
+            "0%,55%,to { transform:translateY(0) }",
+            "25% { transform:translateY(-10px) }"
+          ],
+          "duration_ms": 1800,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-gpu .cube",
+          "source": "css",
+          "name": "cubeSpin",
+          "keyframes": [
+            "to { transform:rotateX(360deg) rotateY(360deg) }"
+          ],
+          "duration_ms": 5000,
+          "delay_ms": 0,
+          "easing": "linear",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-feather .gem",
+          "source": "css",
+          "name": "gemFloat",
+          "keyframes": [
+            "50% { transform:translate(-50%,-60%) rotate(45deg) scale(1.08) }"
+          ],
+          "duration_ms": 2800,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-feather .feather",
+          "source": "css",
+          "name": "featherPulse",
+          "keyframes": [
+            "50% { transform:translate(-50%,-50%) scale(1.16);opacity:.2 }"
+          ],
+          "duration_ms": 2800,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        },
+        {
+          "selector": ".fx-audio .bars i",
+          "source": "css",
+          "name": "eq",
+          "keyframes": [
+            "50% { transform:scaleY(.45) }"
+          ],
+          "duration_ms": 1100,
+          "delay_ms": 0,
+          "easing": "ease-in-out",
+          "iterations": "infinite"
+        }
+      ]
+    },
+    "scene": {
+      "ms": 0,
+      "keys": [
+        "site",
+        "tier",
+        "scene",
+        "score",
+        "applicable"
+      ],
+      "count": 0
+    },
+    "shaders": {
+      "ms": 2,
+      "keys": [
+        "site",
+        "tier",
+        "shaders",
+        "source_matches",
+        "source_total",
+        "source_accuracy",
+        "missing",
+        "mismatches",
+        "extra",
+        "effect_matches",
+        "effect_total",
+        "effect_accuracy",
+        "effect_mismatches"
+      ],
+      "count": 0
+    },
+    "replay": {
+      "ms": 1,
+      "keys": [
+        "site",
+        "tier",
+        "steps",
+        "frames",
+        "assertions_total",
+        "assertions_passed",
+        "assertions_failed",
+        "failures",
+        "scripts_executed",
+        "scripts_skipped",
+        "score",
+        "passed"
+      ]
+    }
+  }
+}

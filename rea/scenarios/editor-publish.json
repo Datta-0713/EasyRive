@@ -1,0 +1,28 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": { "url": "http://127.0.0.1:4180/editor?agent=1&demo=1" },
+  "environment": {
+    "viewport": { "width": 1600, "height": 960, "device_scale_factor": 1 },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    { "step_id": "agent_finishes", "action": "wait_for_timeout", "duration_ms": 8500 },
+    { "step_id": "open_publish", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Publish" } },
+    { "step_id": "publish_modal", "action": "wait_for_timeout", "duration_ms": 600 },
+    { "step_id": "confirm_publish", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Publish & copy link" } },
+    { "step_id": "published_toast", "action": "wait_for_timeout", "duration_ms": 600 }
+  ],
+  "capture": {
+    "after_each_step": ["screenshot"],
+    "at_end": ["screenshot", "dom", "accessibility", "url"],
+    "events": ["console", "page-errors"]
+  }
+}

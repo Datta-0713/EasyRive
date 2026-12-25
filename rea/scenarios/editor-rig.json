@@ -1,0 +1,172 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:4180/editor?fresh=1"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1600,
+      "height": 960,
+      "device_scale_factor": 1
+    },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "load",
+      "action": "wait_for_timeout",
+      "duration_ms": 1600
+    },
+    {
+      "step_id": "pick_shape",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Shape tool"
+      }
+    },
+    {
+      "step_id": "shape_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "place_rect",
+      "action": "click",
+      "locator": {
+        "kind": "css",
+        "selector": ".stage-canvas"
+      }
+    },
+    {
+      "step_id": "rect_placed",
+      "action": "wait_for_timeout",
+      "duration_ms": 400
+    },
+    {
+      "step_id": "add_bone",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Add bone"
+      }
+    },
+    {
+      "step_id": "bone_added",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "add_child",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Add child bone"
+      }
+    },
+    {
+      "step_id": "child_added",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "select_bone1",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Layer Bone 1"
+      }
+    },
+    {
+      "step_id": "bone1_selected",
+      "action": "wait_for_timeout",
+      "duration_ms": 300
+    },
+    {
+      "step_id": "use_ik",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Use as IK"
+      }
+    },
+    {
+      "step_id": "ik_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 450
+    },
+    {
+      "step_id": "select_rect",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Layer Rectangle"
+      }
+    },
+    {
+      "step_id": "rect_selected",
+      "action": "wait_for_timeout",
+      "duration_ms": 300
+    },
+    {
+      "step_id": "parent_rect",
+      "action": "select_option",
+      "locator": {
+        "kind": "css",
+        "selector": "select[aria-label='Parent layer']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "◆ Bone 2 (child)"
+      }
+    },
+    {
+      "step_id": "rect_parented",
+      "action": "wait_for_timeout",
+      "duration_ms": 500
+    },
+    {
+      "step_id": "select_bone2",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Layer Bone 2"
+      }
+    },
+    {
+      "step_id": "bone2_selected",
+      "action": "wait_for_timeout",
+      "duration_ms": 400
+    }
+  ],
+  "capture": {
+    "after_each_step": [
+      "screenshot"
+    ],
+    "at_end": [
+      "screenshot",
+      "dom",
+      "accessibility",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

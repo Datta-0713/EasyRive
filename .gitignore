@@ -1,0 +1,23 @@
+# dependencies / build output
+node_modules/
+dist/
+
+# local browser profile and tool caches
+.rive-login-profile/
+.ultimate-rea/
+
+# reference material and captured Rive Desktop artifacts (binaries / large captures)
+reference/
+captures/
+rea/captures/
+rea/.tmp/
+rea/evidence/
+rea/editor/
+rea/editor-live/
+rea/home/
+rea/mirror-home/
+rea/oracle/
+
+# logs / scratch
+*.log
+rea/_*.tmp

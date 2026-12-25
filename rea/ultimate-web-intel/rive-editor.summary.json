@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-24T10:42:55.137Z",
+  "capture": "rea/editor/capture.normalized.json",
+  "origin": "https://editor.rive.app",
+  "start_url": "https://editor.rive.app/",
+  "title": "Rive - Editor",
+  "completeness": {
+    "transactions": 64,
+    "same_origin_transactions": 52,
+    "mirrorable": 47,
+    "missing_bodies": 4,
+    "third_party": 12,
+    "excluded_ephemeral": 0,
+    "complete": false
+  },
+  "counts": {
+    "resources_same_origin": 52,
+    "third_party": 12,
+    "mirrorable": 47,
+    "missing_bodies": 4,
+    "excluded_ephemeral": 0,
+    "console_entries": 5,
+    "page_errors": 0,
+    "files_for_analyzers": [
+      "index.html",
+      "assets/assets/web/gtag.js",
+      "assets/assets/web/mouse-wheel.1.js",
+      "flutter_bootstrap.js",
+      "assets/FontManifest.json",
+      "wasm/rive_native.js"
+    ],
+    "skipped_binary": 21,
+    "decoded_chars": 15160223
+  },
+  "third_party_origins": [
+    [
+      "https://cdn.jsdelivr.net",
+      2
+    ],
+    [
+      "https://www.googletagmanager.com",
+      2
+    ],
+    [
+      "https://www.google-analytics.com",
+      2
+    ],
+    [
+      "https://www.gstatic.com",
+      2
+    ],
+    [
+      "https://cdn.amplitude.com",
+      1
+    ],
+    [
+      "https://fonts.gstatic.com",
+      1
+    ],
+    [
+      "https://rive.app",
+      1
+    ],
+    [
+      "https://api-cached.rive.app",
+      1
+    ]
+  ],
+  "console": [
+    {
+      "sequence": 32,
+      "level": "debug",
+      "text": "Injecting <script> tag. Using callback.",
+      "url": "https://editor.rive.app/flutter_bootstrap.js?v=gh2-1"
+    },
+    {
+      "sequence": 76,
+      "level": "warning",
+      "text": "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\"> is deprecated. Please include <meta name=\"mobile-web-app-capable\" content=\"yes\">",
+      "url": "https://editor.rive.app/"
+    },
+    {
+      "sequence": 277,
+      "level": "error",
+      "text": "rive_native: deferred replay active (web W1 inline)",
+      "url": "https://cdn.jsdelivr.net/npm/@sentry/browser@5.30.0/build/bundle.min.js"
+    },
+    {
+      "sequence": 290,
+      "level": "log",
+      "text": "[signing] ADD minified:cn \"main\" (moduleName=\"main\", textLen=14231, type=CodeFileType.luau, signIndividually=false)",
+      "url": "https://cdn.jsdelivr.net/npm/@sentry/browser@5.30.0/build/bundle.min.js"
+    },
+    {
+      "sequence": 291,
+      "level": "log",
+      "text": "[signing] ADD minified:cn \"markdown\" (moduleName=\"markdown\", textLen=13444, type=CodeFileType.luau, signIndividually=false)",
+      "url": "https://cdn.jsdelivr.net/npm/@sentry/browser@5.30.0/build/bundle.min.js"
+    }
+  ],
+  "analyzers": {
+    "assets": {
+      "ms": 11,
+      "found_total": 3,
+      "expected_total": 0,
+      "assets": [
+        {
+          "path": "assets/assets/web/gtag.js",
+          "kind": "script",
+          "component": "document",
+          "source": "html:script"
+        },
+        {
+          "path": "assets/assets/web/mouse-wheel.1.js",
+          "kind": "script",
+          "component": "document",
+          "source": "html:script"
+        },
+        {
+          "path": "flutter_bootstrap.js",
+          "kind": "script",
+          "component": "document",
+          "source": "html:script"
+        }
+      ]
+    },
+    "animations": {
+      "ms": 16,
+      "keys": [
+        "site",
+        "tier",
+        "animations",
+        "score"
+      ],
+      "count": 0,
+      "animations": []
+    },
+    "scene": {
+      "ms": 1,
+      "keys": [
+        "site",
+        "tier",
+        "scene",
+        "score",
+        "applicable"
+      ],
+      "count": 0
+    },
+    "shaders": {
+      "ms": 1,
+      "keys": [
+        "site",
+        "tier",
+        "shaders",
+        "source_matches",
+        "source_total",
+        "source_accuracy",
+        "missing",
+        "mismatches",
+        "extra",
+        "effect_matches",
+        "effect_total",
+        "effect_accuracy",
+        "effect_mismatches"
+      ],
+      "count": 0
+    },
+    "replay": {
+      "ms": 10,
+      "error": "script assets/assets/web/gtag.js failed: ReferenceError: window is not defined"
+    }
+  }
+}

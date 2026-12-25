@@ -1,0 +1,43 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": { "url": "http://127.0.0.1:4180/editor" },
+  "environment": {
+    "viewport": { "width": 1600, "height": 960, "device_scale_factor": 1 },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    { "step_id": "load", "action": "wait_for_timeout", "duration_ms": 1600 },
+    { "step_id": "pick_shape", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Shape tool" } },
+    { "step_id": "shape_ready", "action": "wait_for_timeout", "duration_ms": 250 },
+    { "step_id": "place_rect", "action": "click", "locator": { "kind": "css", "selector": ".stage-canvas" } },
+    { "step_id": "rect_placed", "action": "wait_for_timeout", "duration_ms": 450 },
+    { "step_id": "pick_text", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Text tool" } },
+    { "step_id": "text_ready", "action": "wait_for_timeout", "duration_ms": 250 },
+    { "step_id": "place_text", "action": "click", "locator": { "kind": "css", "selector": ".stage-canvas" } },
+    { "step_id": "text_placed", "action": "wait_for_timeout", "duration_ms": 450 },
+    { "step_id": "pick_star", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Star tool" } },
+    { "step_id": "star_ready", "action": "wait_for_timeout", "duration_ms": 250 },
+    { "step_id": "place_star", "action": "click", "locator": { "kind": "css", "selector": ".stage-canvas" } },
+    { "step_id": "star_placed", "action": "wait_for_timeout", "duration_ms": 450 },
+    { "step_id": "pick_pen", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Pen tool" } },
+    { "step_id": "pen_ready", "action": "wait_for_timeout", "duration_ms": 250 },
+    { "step_id": "pen_point", "action": "click", "locator": { "kind": "css", "selector": ".stage-canvas" } },
+    { "step_id": "pen_done", "action": "press", "locator": { "kind": "css", "selector": ".stage-canvas" }, "key": "Enter" },
+    { "step_id": "pen_placed", "action": "wait_for_timeout", "duration_ms": 500 },
+    { "step_id": "open_export", "action": "click", "locator": { "kind": "role", "role": "button", "name": "Export project" } },
+    { "step_id": "export_modal", "action": "wait_for_timeout", "duration_ms": 600 }
+  ],
+  "capture": {
+    "after_each_step": ["screenshot"],
+    "at_end": ["screenshot", "dom", "accessibility", "url"],
+    "events": ["console", "page-errors"]
+  }
+}

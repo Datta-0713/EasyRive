@@ -1,0 +1,32 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": { "url": "http://127.0.0.1:4182/public/scene-sandbox.html?frame=36" },
+  "environment": {
+    "viewport": { "width": 1600, "height": 960, "device_scale_factor": 1 },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    { "step_id": "load", "action": "wait_for_timeout", "duration_ms": 2000 },
+    { "step_id": "node_mode", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "n" },
+    { "step_id": "select_star", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "2" },
+    { "step_id": "bones_on", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "b" },
+    { "step_id": "select_wave", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "4" },
+    { "step_id": "design_mode", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "n" },
+    { "step_id": "play", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "p" },
+    { "step_id": "mid_anim", "action": "wait_for_timeout", "duration_ms": 520 },
+    { "step_id": "pause", "action": "press", "locator": { "kind": "css", "selector": "#canvas" }, "key": "p" }
+  ],
+  "capture": {
+    "after_each_step": ["screenshot"],
+    "at_end": ["dom", "accessibility", "url"],
+    "events": ["console", "page-errors"]
+  }
+}

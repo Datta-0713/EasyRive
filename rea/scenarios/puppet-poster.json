@@ -1,0 +1,8 @@
+{
+  "browser": { "mode": "launch", "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "headless": true },
+  "start_url": { "url": "http://127.0.0.1:4182/index.html?poster=1&project=puppet.json&anim=anim-idle&t=0.3&bones=0" },
+  "environment": { "viewport": { "width": 1280, "height": 720, "device_scale_factor": 1 }, "locale": "en-US", "timezone": "UTC", "color_scheme": "dark", "reduced_motion": "no-preference", "service_workers": "block" },
+  "actions": [ { "step_id": "poster", "action": "wait_for_timeout", "duration_ms": 3000 } ],
+  "capture": { "after_each_step": [], "at_end": ["screenshot"], "events": ["console", "page-errors"] },
+  "command_timeout_ms": 90000
+}

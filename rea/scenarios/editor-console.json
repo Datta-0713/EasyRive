@@ -1,0 +1,284 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "http://127.0.0.1:4180/editor?fresh=1"
+  },
+  "environment": {
+    "viewport": {
+      "width": 1600,
+      "height": 960,
+      "device_scale_factor": 1
+    },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "dark",
+    "reduced_motion": "no-preference",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "load",
+      "action": "wait_for_timeout",
+      "duration_ms": 1600
+    },
+    {
+      "step_id": "open_console",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle console"
+      }
+    },
+    {
+      "step_id": "console_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "cmd_add",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.add(\"star\", \"Hero Star\")"
+      }
+    },
+    {
+      "step_id": "run_add",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "wait_add",
+      "action": "wait_for_timeout",
+      "duration_ms": 300
+    },
+    {
+      "step_id": "cmd_move",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.move(\"Hero Star\", 200, 140)"
+      }
+    },
+    {
+      "step_id": "run_move",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "wait_move",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "cmd_bone",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.bone(\"Arm\")"
+      }
+    },
+    {
+      "step_id": "run_bone",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "wait_bone",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "cmd_parent",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.parent(\"Hero Star\", \"Arm\")"
+      }
+    },
+    {
+      "step_id": "run_parent",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "wait_parent",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "cmd_key",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.key(\"rotation\", 35, 800)"
+      }
+    },
+    {
+      "step_id": "run_key",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "wait_key",
+      "action": "wait_for_timeout",
+      "duration_ms": 250
+    },
+    {
+      "step_id": "cmd_inspect",
+      "action": "fill",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "value": {
+        "source": "literal",
+        "value": "api.layers"
+      }
+    },
+    {
+      "step_id": "run_inspect",
+      "action": "press",
+      "locator": {
+        "kind": "css",
+        "selector": "input[aria-label='Console command']"
+      },
+      "key": "Enter"
+    },
+    {
+      "step_id": "console_done",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "open_testing",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle testing"
+      }
+    },
+    {
+      "step_id": "testing_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 300
+    },
+    {
+      "step_id": "run_checks",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Run checks"
+      }
+    },
+    {
+      "step_id": "checks_done",
+      "action": "wait_for_timeout",
+      "duration_ms": 500
+    },
+    {
+      "step_id": "open_problems",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle problems"
+      }
+    },
+    {
+      "step_id": "problems_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "open_changes",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle changes"
+      }
+    },
+    {
+      "step_id": "changes_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    },
+    {
+      "step_id": "open_audio",
+      "action": "click",
+      "locator": {
+        "kind": "role",
+        "role": "button",
+        "name": "Toggle audio"
+      }
+    },
+    {
+      "step_id": "audio_ready",
+      "action": "wait_for_timeout",
+      "duration_ms": 350
+    }
+  ],
+  "capture": {
+    "after_each_step": [
+      "screenshot"
+    ],
+    "at_end": [
+      "screenshot",
+      "dom",
+      "accessibility",
+      "url"
+    ],
+    "events": [
+      "console",
+      "page-errors"
+    ]
+  }
+}

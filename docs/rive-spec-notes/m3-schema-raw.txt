@@ -1,0 +1,855 @@
+
+
+######## StateMachine
+StateMachine  (typeKey 53)
+extends StateMachineResolver > Animation > ArtboardProvider
+
+own properties:
+  flags                              uint         key 960     = 0
+
+inherited from Animation:
+  name                               String       key 55
+      Name of the animation.
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineLayer
+StateMachineLayer  (typeKey 57)
+extends StateMachineComponent > ArtboardProvider
+
+own properties:
+  flags                              uint         key 754     = 0
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## AnimationState
+AnimationState  (typeKey 61)
+extends AdvanceableState > LayerState > StateMachineLayerComponent > ArtboardProvider
+
+own properties:
+  animationId                        Id           key 149
+      Id of the animation this layer state refers to.
+
+inherited from AdvanceableState:
+  speed                              double       key 292     = 1
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## EntryState
+EntryState  (typeKey 63)
+extends LayerState > StateMachineLayerComponent > ArtboardProvider
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## AnyState
+AnyState  (typeKey 62)
+extends LayerState > StateMachineLayerComponent > ArtboardProvider
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ExitState
+ExitState  (typeKey 64)
+extends LayerState > StateMachineLayerComponent > ArtboardProvider
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateTransition
+StateTransition  (typeKey 65)
+extends StateMachineLayerComponent > ArtboardProvider
+
+own properties:
+  stateToId                          Id           key 151
+      Id of the state this transition leads to.
+  flags                              uint         key 152     = 0
+  duration                       B   uint         key 158     = 0
+      Duration of the trasition (mix time) in milliseconds or percentage (0-100) based on flags.
+  exitTime                           uint         key 160     = 0
+      Duration in milliseconds that must elapse before allowing the state to change. If the flags mark this property as being percentage based, the value is in 0-100% of the outgoing animation's duration
+  interpolationType                  uint         key 349     = linear
+      The type of interpolation index in Interpolation applied to this state transition ('linear' by default).
+      accepts: hold (0), linear (1), cubic (2), cubicValue (3), elastic (4), scripted (5)
+  interpolatorId                     Id           key 350
+      The id of the custom interpolator used when interpolation is Cubic.
+  randomWeight                       uint         key 537     = 1
+      Weight of the transition in the overall random options
+
+7 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionBoolCondition
+TransitionBoolCondition  (typeKey 71)
+extends TransitionValueCondition > TransitionInputCondition > TransitionCondition > ArtboardProvider
+
+inherited from TransitionValueCondition:
+  opValue                            uint8        key 156     = equal
+      Integer representation of the StateMachineOp enum.
+      accepts: equal (0), notEqual (1), lessThanOrEqual (2), greaterThanOrEqual (3), lessThan (4), greaterThan (5)
+
+inherited from TransitionInputCondition:
+  inputId                            Id           key 155
+      Id of the StateMachineInput referenced.
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionNumberCondition
+TransitionNumberCondition  (typeKey 70)
+extends TransitionValueCondition > TransitionInputCondition > TransitionCondition > ArtboardProvider
+
+own properties:
+  value                              double       key 157     = 0
+
+inherited from TransitionValueCondition:
+  opValue                            uint8        key 156     = equal
+      Integer representation of the StateMachineOp enum.
+      accepts: equal (0), notEqual (1), lessThanOrEqual (2), greaterThanOrEqual (3), lessThan (4), greaterThan (5)
+
+inherited from TransitionInputCondition:
+  inputId                            Id           key 155
+      Id of the StateMachineInput referenced.
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionTriggerCondition
+TransitionTriggerCondition  (typeKey 68)
+extends TransitionInputCondition > TransitionCondition > ArtboardProvider
+
+inherited from TransitionInputCondition:
+  inputId                            Id           key 155
+      Id of the StateMachineInput referenced.
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionViewModelCondition
+TransitionViewModelCondition  (typeKey 482)
+extends TransitionCondition > ArtboardProvider
+
+own properties:
+  opValue                            uint         key 650     = equal
+      Integer representation of the StateMachineOp enum.
+      accepts: equal (0), notEqual (1), lessThanOrEqual (2), greaterThanOrEqual (3), lessThan (4), greaterThan (5)
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionPropertyViewModelComparator
+TransitionPropertyViewModelComparator  (typeKey 479)
+extends TransitionPropertyComparator > TransitionComparator
+
+no matching properties
+
+
+######## TransitionValueBooleanComparator
+TransitionValueBooleanComparator  (typeKey 481)
+extends TransitionValueComparator > TransitionComparator
+
+own properties:
+  value                              bool         key 647     = false
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionValueNumberComparator
+TransitionValueNumberComparator  (typeKey 484)
+extends TransitionValueComparator > TransitionComparator
+
+own properties:
+  value                              double       key 652     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionValueStringComparator
+TransitionValueStringComparator  (typeKey 486)
+extends TransitionValueComparator > TransitionComparator
+
+own properties:
+  value                              String       key 654
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## TransitionValueTriggerCondition ERR
+
+
+######## BlendState1DViewModel
+BlendState1DViewModel  (typeKey 528)
+extends BlendState1D > BlendState > LayerState > StateMachineLayerComponent > ArtboardProvider
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BlendState1DInput
+BlendState1DInput  (typeKey 76)
+extends BlendState1D > BlendState > LayerState > StateMachineLayerComponent > ArtboardProvider
+
+own properties:
+  inputId                            Id           key 167
+      Id of the input that drives the mix value for this blend state.
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BlendAnimation1D
+BlendAnimation1D  (typeKey 75)
+extends BlendAnimation > ArtboardProvider
+
+own properties:
+  value                              double       key 166     = 0
+
+inherited from BlendAnimation:
+  animationId                        Id           key 165
+      Id of the animation this BlendAnimation references.
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BlendStateDirect
+BlendStateDirect  (typeKey 73)
+extends BlendState > LayerState > StateMachineLayerComponent > ArtboardProvider
+
+inherited from LayerState:
+  flags                              uint         key 536     = 0
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BlendAnimationDirect
+BlendAnimationDirect  (typeKey 77)
+extends BlendAnimation > ArtboardProvider
+
+own properties:
+  inputId                            Id           key 168
+      Id of the input that drives the direct mix value for this animation.
+  mixValue                           double       key 297     = 100
+      Direct mix value for this animation.
+  blendSource                        uint         key 298     = inputId
+      Source to use when establishing the mix value for the animation. 0 means look at the input, 1 look at the mixValue, 2 look at the bindableProperty.
+      accepts: inputId (0), mixValue (1), dataBindId (2)
+
+inherited from BlendAnimation:
+  animationId                        Id           key 165
+      Id of the animation this BlendAnimation references.
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BlendStateTransition
+BlendStateTransition  (typeKey 78)
+extends StateTransition > StateMachineLayerComponent > ArtboardProvider
+
+own properties:
+  exitBlendAnimationId               Id           key 171
+      Id of the state the blend state animation used for exit time calculation.
+
+inherited from StateTransition:
+  stateToId                          Id           key 151
+      Id of the state this transition leads to.
+  flags                              uint         key 152     = 0
+  duration                       B   uint         key 158     = 0
+      Duration of the trasition (mix time) in milliseconds or percentage (0-100) based on flags.
+  exitTime                           uint         key 160     = 0
+      Duration in milliseconds that must elapse before allowing the state to change. If the flags mark this property as being percentage based, the value is in 0-100% of the outgoing animation's duration
+  interpolationType                  uint         key 349     = linear
+      The type of interpolation index in Interpolation applied to this state transition ('linear' by default).
+      accepts: hold (0), linear (1), cubic (2), cubicValue (3), elastic (4), scripted (5)
+  interpolatorId                     Id           key 350
+      The id of the custom interpolator used when interpolation is Cubic.
+  randomWeight                       uint         key 537     = 1
+      Weight of the transition in the overall random options
+
+8 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineListenerSingle
+StateMachineListenerSingle  (typeKey 114)
+extends StateMachineListener > StateMachineComponent > ArtboardProvider
+
+own properties:
+  listenerTypeValue                  uint         key 225     = enter
+      Listener type (hover, click, etc).
+      accepts: enter (0), exit (1), down (2), up (3), move (4), event (5), click (6), componentProvided (7), textInput (8), dragStart (9), dragEnd (10), viewModel (11), drag (12), focus (13), blur (14), keyboard (15), semanticAction (16), gamepad (17)
+  eventId                            Id           key 399
+      Event id for the associated event, if listenerType is event
+  viewModelPathIds                   List<Id>     key 868
+      Path to the selected view model trigger property if listenerType is a viewModel trigger.
+
+inherited from StateMachineListener:
+  targetId                           Id           key 224
+  phaseValue                         uint8        key 535     = normal
+      When this listener runs relative to the rest of its input. 'normal' runs with the target's own handling. 'capture' runs first, outermost artboard and ancestor inward, ahead of every normal listener; a capture listener that asks for an exact key claims it from normal handling inside its target, and one with a press type claims the press only with listenerFlags' stopPropagation.
+      accepts: normal (0), capture (1)
+  listenerFlags                      uint8        key 1137    = 0
+      How this listener treats the input it handles, as a bitmask. 1 stopPropagation: a capture listener with a press type claims the press, so normal handling inside its target misses it until the release; without it, the listener only observes the press. 2 lockPointer: a drag this listener follows asks the host to lock the pointer until the drag ends; a host that can't leaves it an ordinary drag.
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+7 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineListener
+StateMachineListener  (typeKey 654)
+extends StateMachineComponent > ArtboardProvider
+
+own properties:
+  targetId                           Id           key 224
+  phaseValue                         uint8        key 535     = normal
+      When this listener runs relative to the rest of its input. 'normal' runs with the target's own handling. 'capture' runs first, outermost artboard and ancestor inward, ahead of every normal listener; a capture listener that asks for an exact key claims it from normal handling inside its target, and one with a press type claims the press only with listenerFlags' stopPropagation.
+      accepts: normal (0), capture (1)
+  listenerFlags                      uint8        key 1137    = 0
+      How this listener treats the input it handles, as a bitmask. 1 stopPropagation: a capture listener with a press type claims the press, so normal handling inside its target misses it until the release; without it, the listener only observes the press. 2 lockPointer: a drag this listener follows asks the host to lock the pointer until the drag ends; a host that can't leaves it an ordinary drag.
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerViewModelChange
+ListenerViewModelChange  (typeKey 487)
+extends ListenerAction
+
+own properties:
+  inputValue                         uint8        key 453     = none
+      Which value of the listener's triggering input to write instead of the bindable property's own value; see ListenerInputValue
+      accepts: none (0), pointerX (1), pointerY (2), pointerDeltaX (3), pointerDeltaY (4), keyPressed (5), text (6), focused (7), gamepadButtonPressed (8), gamepadButtonValue (9), gamepadAxis (10), gamepadChangedValue (11)
+  inputValueIndex                    uint8        key 454     = 0
+      W3C gamepad button or axis index read by the gamepadButtonPressed, gamepadButtonValue and gamepadAxis input values
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerAlignTarget
+ListenerAlignTarget  (typeKey 126)
+extends ListenerAction
+
+own properties:
+  targetId                           Id           key 240
+  preserveOffset                     bool         key 541     = false
+      Whether to preserve offset between mouse position and target position.
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerFireEvent
+ListenerFireEvent  (typeKey 168)
+extends ListenerAction
+
+own properties:
+  eventId                            Id           key 389
+      Id of the Event referenced.
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerTriggerChange
+ListenerTriggerChange  (typeKey 115)
+extends ListenerInputChange > ListenerAction
+
+inherited from ListenerInputChange:
+  inputId                            Id           key 227
+      Id of the StateMachineInput referenced.
+  nestedInputId                      Id           key 400
+      Id of the NestedInput referenced if this is listening to a nested input.
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerBoolChange
+ListenerBoolChange  (typeKey 117)
+extends ListenerInputChange > ListenerAction
+
+own properties:
+  value                              uint         key 228     = true
+      Value to set the input to when the listener occurs.
+      accepts: false (0), true (1), toggle (2)
+
+inherited from ListenerInputChange:
+  inputId                            Id           key 227
+      Id of the StateMachineInput referenced.
+  nestedInputId                      Id           key 400
+      Id of the NestedInput referenced if this is listening to a nested input.
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ListenerNumberChange
+ListenerNumberChange  (typeKey 118)
+extends ListenerInputChange > ListenerAction
+
+own properties:
+  value                              double       key 229     = 0
+      Value to set the input to when the listener occurs.
+
+inherited from ListenerInputChange:
+  inputId                            Id           key 227
+      Id of the StateMachineInput referenced.
+  nestedInputId                      Id           key 400
+      Id of the NestedInput referenced if this is listening to a nested input.
+
+inherited from ListenerAction:
+  flags                              uint         key 980     = 0
+      Bit 0 selects the scheduled phase for layer-owned actions (0 = atStart, 1 = atEnd, matching StateMachineFireOccurance); ignored for listener-owned ones. Bits 1-2 hold the parent kind the runtime imports against (0 = Listener, 1 = Transition, 2 = State), since listenerId does not reach the runtime. Set from the nesting on export -- do not author it by hand.
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## Joystick
+Joystick  (typeKey 148)
+extends Component > ArtboardProvider
+
+own properties:
+  x                             AB   double       key 299     = 0
+  y                             AB   double       key 300     = 0
+  posX                           B   double       key 303     = 0
+  posY                           B   double       key 304     = 0
+  originX                            double       key 307     = 0.5
+      Origin x in normalized coordinates (0.5 = center, 0 = left, 1 = right).
+  originY                            double       key 308     = 0.5
+      Origin y in normalized coordinates (0.5 = center, 0 = top, 1 = bottom).
+  width                          B   double       key 305     = 100
+  height                         B   double       key 306     = 100
+  xId                                Id           key 301
+  yId                                Id           key 302
+  joystickFlags                      uint         key 312     = 0
+  handleSourceId                     Id           key 313
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+15 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModel
+ViewModel  (typeKey 435)
+extends ViewModelComponent
+
+own properties:
+  viewModelType                      uint         key 981     = standard
+      Identifies view models that have special uses, like text input view models
+      accepts: standard (0), textInput (1), global (2), textStyle (3)
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelProperty
+ViewModelProperty  (typeKey 430)
+extends ViewModelComponent
+
+own properties:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelPropertyNumber
+ViewModelPropertyNumber  (typeKey 431)
+extends ViewModelProperty > ViewModelComponent
+
+inherited from ViewModelProperty:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelPropertyBoolean
+ViewModelPropertyBoolean  (typeKey 448)
+extends ViewModelProperty > ViewModelComponent
+
+inherited from ViewModelProperty:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelPropertyString
+ViewModelPropertyString  (typeKey 443)
+extends ViewModelProperty > ViewModelComponent
+
+inherited from ViewModelProperty:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelPropertyColor
+ViewModelPropertyColor  (typeKey 440)
+extends ViewModelProperty > ViewModelComponent
+
+inherited from ViewModelProperty:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelPropertyTrigger
+ViewModelPropertyTrigger  (typeKey 502)
+extends ViewModelProperty > ViewModelComponent
+
+inherited from ViewModelProperty:
+  symbolTypeValue                    uint8        key 875     = none
+      Special types of properties. 0 is not a special value type
+      accepts: none (0), vertexX (1), vertexY (2), cubicVertexInPointX (3), cubicVertexInPointY (4), cubicVertexOutPointX (5), cubicVertexOutPointY (6), rotation (7), inRotation (8), outRotation (9), distance (10), inDistance (11), outDistance (12), textStyle (13), textContent (14), itemIndex (15), drawIndex (16), globalTextStyle (17)
+  componentProps                     uint8        key 957     = 0
+      Bitfield that stores data about the property including whether its an input or an output of a stateful component
+
+inherited from ViewModelComponent:
+  name                               String       key 557
+
+3 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstance
+ViewModelInstance  (typeKey 437)
+extends ContainerComponent > Component > ArtboardProvider
+
+own properties:
+  viewModelId                        Id           key 566
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstanceNumber
+ViewModelInstanceNumber  (typeKey 442)
+extends ViewModelInstanceValue > Component > ArtboardProvider
+
+own properties:
+  propertyValue                 AB   double       key 575     = 0
+      The number value.
+
+inherited from ViewModelInstanceValue:
+  viewModelPropertyId                Id           key 554
+      Identifier of the property this value will provide data for. At runtime these ids are normalized relative to the ViewModel itself.
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+5 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstanceBoolean
+ViewModelInstanceBoolean  (typeKey 449)
+extends ViewModelInstanceValue > Component > ArtboardProvider
+
+own properties:
+  propertyValue                 AB   bool         key 593     = false
+      The boolean value.
+
+inherited from ViewModelInstanceValue:
+  viewModelPropertyId                Id           key 554
+      Identifier of the property this value will provide data for. At runtime these ids are normalized relative to the ViewModel itself.
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+5 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstanceString
+ViewModelInstanceString  (typeKey 433)
+extends ViewModelInstanceValue > Component > ArtboardProvider
+
+own properties:
+  propertyValue                 AB   String       key 561
+      The string value.
+
+inherited from ViewModelInstanceValue:
+  viewModelPropertyId                Id           key 554
+      Identifier of the property this value will provide data for. At runtime these ids are normalized relative to the ViewModel itself.
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+5 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstanceColor
+ViewModelInstanceColor  (typeKey 426)
+extends ViewModelInstanceValue > Component > ArtboardProvider
+
+own properties:
+  propertyValue                 AB   Color        key 555     = 0xFF000000
+      The color value
+
+inherited from ViewModelInstanceValue:
+  viewModelPropertyId                Id           key 554
+      Identifier of the property this value will provide data for. At runtime these ids are normalized relative to the ViewModel itself.
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+5 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## ViewModelInstanceTrigger
+ViewModelInstanceTrigger  (typeKey 501)
+extends ViewModelInstanceValue > Component > ArtboardProvider
+
+own properties:
+  propertyValue                 AB   uint         key 687     = 0
+      The boolean value.
+  fire                          A    callback     key 1016
+      Callback type used for keying the trigger
+
+inherited from ViewModelInstanceValue:
+  viewModelPropertyId                Id           key 554
+      Identifier of the property this value will provide data for. At runtime these ids are normalized relative to the ViewModel itself.
+
+inherited from Component:
+  name                               String       key 4
+  parentId                           Id           key 5
+  flags                              uint         key 130     = 0
+
+6 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## DataBindContext
+DataBindContext  (typeKey 447)
+extends DataBind
+
+own properties:
+  sourcePathIds                      List<Id>     key 588
+      Path to the selected property.
+
+inherited from DataBind:
+  propertyKey                        uint         key 586     = CoreContext.invalidPropertyKey
+      The property that is targeted.
+  flags                              uint         key 587     = 0
+  converterId                        Id           key 660
+
+4 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## DataConverterRangeMapper
+DataConverterRangeMapper  (typeKey 519)
+extends DataConverter
+
+own properties:
+  interpolationType                  uint         key 713     = linear
+      The type of interpolation index in KeyframeInterpolation applied to this layout.
+      accepts: hold (0), linear (1), cubic (2), cubicValue (3), elastic (4), scripted (5)
+  interpolatorId                     Id           key 714
+      The id of the custom interpolator used when interpolation is Cubic.
+  flags                              uint         key 715     = 0
+  minInput                       B   double       key 716     = 1
+      Min value the input will map from
+  maxInput                       B   double       key 717     = 1
+      Max value the input will map from
+  minOutput                      B   double       key 718     = 1
+      Min value the output will map to
+  maxOutput                      B   double       key 719     = 1
+      Max value the output will map to
+
+inherited from DataConverter:
+  name                               String       key 662
+
+8 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BindablePropertyBoolean
+BindablePropertyBoolean  (typeKey 472)
+extends BindableProperty
+
+own properties:
+  propertyValue                  B   bool         key 634     = false
+      A property of type bool that can be used for data binding.
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BindablePropertyNumber
+BindablePropertyNumber  (typeKey 473)
+extends BindableProperty
+
+own properties:
+  propertyValue                  B   double       key 636     = 0
+      A property of type double that can be used for data binding.
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BindablePropertyString
+BindablePropertyString  (typeKey 471)
+extends BindableProperty
+
+own properties:
+  propertyValue                  B   String       key 635
+      A property of type String that can be used for data binding.
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## BindablePropertyTrigger
+BindablePropertyTrigger  (typeKey 503)
+extends BindablePropertyInteger > BindableProperty
+
+inherited from BindablePropertyInteger:
+  propertyValue                  B   uint         key 686     = 0
+      A property of type uint that can be used for data binding.
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineBool
+StateMachineBool  (typeKey 59)
+extends StateMachineInput > StateMachineComponent > ArtboardProvider
+
+own properties:
+  value                              bool         key 141     = false
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineNumber
+StateMachineNumber  (typeKey 56)
+extends StateMachineInput > StateMachineComponent > ArtboardProvider
+
+own properties:
+  value                              double       key 140     = 0
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineTrigger
+StateMachineTrigger  (typeKey 58)
+extends StateMachineInput > StateMachineComponent > ArtboardProvider
+
+inherited from StateMachineComponent:
+  name                               String       key 138
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## StateMachineFireEvent
+StateMachineFireEvent  (typeKey 169)
+extends StateMachineFireAction
+
+own properties:
+  eventId                            Id           key 392
+      Id of the Event referenced.
+
+inherited from StateMachineFireAction:
+  occursValue                        uint8        key 393     = atStart
+      When the event fires.
+      accepts: atStart (0), atEnd (1)
+
+2 properties.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).
+
+
+######## DataConverterBooleanNegate
+DataConverterBooleanNegate  (typeKey 535)
+extends DataConverter
+
+inherited from DataConverter:
+  name                               String       key 662
+
+1 property.  A = animatable, B = bindable, D = derived (computed, not authored -- bind to it, do not set it).

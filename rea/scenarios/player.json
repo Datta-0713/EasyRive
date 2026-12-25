@@ -1,0 +1,16 @@
+{
+  "browser": { "mode": "launch", "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "headless": true },
+  "start_url": { "url": "http://127.0.0.1:4181/player.html" },
+  "environment": { "viewport": { "width": 1000, "height": 760, "device_scale_factor": 1 }, "locale": "en-US", "timezone": "UTC", "color_scheme": "dark", "reduced_motion": "no-preference", "service_workers": "block" },
+  "capture": {
+    "after_each_step": ["screenshot"],
+    "at_end": ["screenshot", "dom", "accessibility", "url"],
+    "events": ["console", "page-errors"]
+  },
+  "actions": [
+    { "step_id": "load", "action": "wait_for_timeout", "duration_ms": 900 },
+    { "step_id": "fire_go", "action": "click", "locator": { "kind": "role", "role": "button", "name": "go" } },
+    { "step_id": "mid_spin", "action": "wait_for_timeout", "duration_ms": 650 },
+    { "step_id": "after_spin", "action": "wait_for_timeout", "duration_ms": 1400 }
+  ]
+}
